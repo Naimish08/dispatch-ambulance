@@ -1,0 +1,815 @@
+1761308339914 | SERVER_STARTED | id=0 | port=5099
+1761308339911 | LEADER_ELECTED | leaderPort=5299
+1761308340183 | SERVER_STARTED | id=1 | port=5199
+1761308340183 | LEADER_ELECTED | leaderPort=5299
+1761308340194 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=1
+1761308340686 | SERVER_STARTED | id=2 | port=5299
+1761308340689 | LEADER_HEARTBEAT | leaderPort=5299
+1761308340689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308341211}
+1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308341219}
+1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308341218}
+1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308341219}
+1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308341220}
+1761308341283 | REPLICATE_APPLY | version=5 | entries=5
+1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
+1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
+1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
+1761308341292 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
+1761308341295 | REPLICATE_APPLY | version=5 | entries=5
+1761308341296 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
+1761308341296 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
+1761308341297 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
+1761308341297 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
+1761308341299 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
+1761308341301 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
+1761308342687 | LEADER_HEARTBEAT | leaderPort=5299
+1761308342731 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308342731}
+1761308342731 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308342731}
+1761308342733 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308342731}
+1761308342733 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308342731}
+1761308342734 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308342733}
+1761308342735 | REPLICATE_APPLY | version=7 | entries=5
+1761308342736 | REPLICATE_SEND | toPort=5199 | version=7 | entries=5
+1761308342736 | REPLICATE_APPLY | version=9 | entries=5
+1761308342737 | REPLICATE_APPLY | version=10 | entries=5
+1761308342737 | REPLICATE_SEND | toPort=5199 | version=9 | entries=5
+1761308342739 | REPLICATE_SEND | toPort=5199 | version=7 | entries=5
+1761308342739 | REPLICATE_SEND | toPort=5199 | version=10 | entries=5
+1761308342741 | REPLICATE_APPLY | version=7 | entries=5
+1761308342742 | REPLICATE_SEND | toPort=5299 | version=7 | entries=5
+1761308342742 | REPLICATE_APPLY | version=9 | entries=5
+1761308342744 | REPLICATE_SEND | toPort=5299 | version=9 | entries=5
+1761308342744 | REPLICATE_SEND | toPort=5299 | version=7 | entries=5
+1761308342745 | REPLICATE_APPLY | version=10 | entries=5
+1761308342746 | REPLICATE_SEND | toPort=5299 | version=10 | entries=5
+1761308342746 | REPLICATE_SEND | toPort=5199 | version=10 | entries=5
+1761308342751 | REPLICATE_SEND | toPort=5299 | version=10 | entries=5
+1761308344236 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308344235}
+1761308344237 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308344237}
+1761308344237 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308344236}
+1761308344239 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308344237}
+1761308344239 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308344237}
+1761308344242 | REPLICATE_APPLY | version=15 | entries=5
+1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
+1761308344243 | REPLICATE_SEND | toPort=5199 | version=13 | entries=5
+1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
+1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
+1761308344248 | REPLICATE_APPLY | version=15 | entries=5
+1761308344249 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
+1761308344250 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
+1761308344249 | REPLICATE_SEND | toPort=5299 | version=13 | entries=5
+1761308344250 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
+1761308344255 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
+1761308344259 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
+1761308344289 | ASSIGNED | req=REQ-3 | amb=AMB-5 | etaMin=109 | distKm=65.60
+1761308344289 | ASSIGNED | req=REQ-2 | amb=AMB-5 | etaMin=174 | distKm=104.23
+1761308344289 | ASSIGNED | req=REQ-0 | amb=AMB-5 | etaMin=141 | distKm=84.80
+1761308344290 | REPLICATE_SEND | toPort=5099 | version=16 | entries=5
+1761308344290 | REPLICATE_SEND | toPort=5099 | version=16 | entries=5
+1761308344290 | ASSIGNED | req=REQ-1 | amb=AMB-4 | etaMin=74 | distKm=44.53
+1761308344290 | REPLICATE_SEND | toPort=5199 | version=16 | entries=5
+1761308344291 | REPLICATE_APPLY | version=17 | entries=5
+1761308344292 | REPLICATE_SEND | toPort=5199 | version=17 | entries=5
+1761308344292 | REPLICATE_SEND | toPort=5199 | version=16 | entries=5
+1761308344292 | REPLICATE_SEND | toPort=5299 | version=16 | entries=5
+1761308344292 | LOAD_BALANCER | port=5099 | req=REQ-2 | res=Assigned AMB-5, ETA 174 min, distance 104.23 km
+1761308344292 | LOAD_BALANCER | port=5199 | req=REQ-0 | res=Assigned AMB-5, ETA 141 min, distance 84.80 km
+1761308344293 | REPLICATE_SEND | toPort=5299 | version=16 | entries=5
+1761308344292 | LOAD_BALANCER | port=5099 | req=REQ-1 | res=Assigned AMB-4, ETA 74 min, distance 44.53 km
+1761308344293 | LOAD_BALANCER | port=5299 | req=REQ-3 | res=Assigned AMB-5, ETA 109 min, distance 65.60 km
+1761308344294 | REPLICATE_APPLY | version=17 | entries=5
+1761308344298 | REPLICATE_SEND | toPort=5299 | version=17 | entries=5
+1761308344298 | ASSIGNED | req=REQ-4 | amb=AMB-3 | etaMin=209 | distKm=125.28
+1761308344299 | ASSIGNED | req=REQ-6 | amb=AMB-1 | etaMin=56 | distKm=33.73
+1761308344299 | LOAD_BALANCER | port=5199 | req=REQ-4 | res=Assigned AMB-3, ETA 209 min, distance 125.28 km
+1761308344300 | ASSIGNED | req=REQ-5 | amb=AMB-3 | etaMin=153 | distKm=92.03
+1761308344300 | ASSIGNED | req=REQ-7 | amb=AMB-1 | etaMin=139 | distKm=83.59
+1761308344300 | REPLICATE_SEND | toPort=5099 | version=18 | entries=5
+1761308344300 | LOAD_BALANCER | port=5099 | req=REQ-6 | res=Assigned AMB-1, ETA 56 min, distance 33.73 km
+1761308344301 | LOAD_BALANCER | port=5299 | req=REQ-5 | res=Assigned AMB-3, ETA 153 min, distance 92.03 km
+1761308344301 | LOAD_BALANCER | port=5199 | req=REQ-7 | res=Assigned AMB-1, ETA 139 min, distance 83.59 km
+1761308344302 | REPLICATE_APPLY | version=19 | entries=5
+1761308344302 | REPLICATE_SEND | toPort=5199 | version=18 | entries=5
+1761308344303 | ASSIGNED | req=REQ-8 | amb=AMB-2 | etaMin=209 | distKm=125.44
+1761308344304 | REPLICATE_SEND | toPort=5099 | version=18 | entries=5
+1761308344304 | REPLICATE_SEND | toPort=5099 | version=19 | entries=5
+1761308344305 | REPLICATE_SEND | toPort=5299 | version=18 | entries=5
+1761308344305 | LOAD_BALANCER | port=5299 | req=REQ-8 | res=Assigned AMB-2, ETA 209 min, distance 125.44 km
+1761308344305 | ASSIGNED | req=REQ-9 | amb=AMB-2 | etaMin=128 | distKm=76.96
+1761308344307 | REPLICATE_SEND | toPort=5299 | version=18 | entries=5
+1761308344307 | REPLICATE_APPLY | version=20 | entries=5
+1761308344307 | REPLICATE_SEND | toPort=5099 | version=19 | entries=5
+1761308344307 | LOAD_BALANCER | port=5099 | req=REQ-9 | res=Assigned AMB-2, ETA 128 min, distance 76.96 km
+1761308344307 | REPLICATE_SEND | toPort=5299 | version=19 | entries=5
+1761308344309 | REPLICATE_SEND | toPort=5199 | version=20 | entries=5
+1761308344309 | REPLICATE_SEND | toPort=5199 | version=18 | entries=5
+1761308344312 | REPLICATE_SEND | toPort=5199 | version=19 | entries=5
+1761308344314 | REPLICATE_APPLY | version=20 | entries=5
+1761308344315 | REPLICATE_SEND | toPort=5299 | version=20 | entries=5
+1761308344686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308344884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308345187 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308345690 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308345742 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308345741}
+1761308345743 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308345741}
+1761308345744 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308345744}
+1761308345744 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308345742}
+1761308345745 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308345743}
+1761308345746 | REPLICATE_APPLY | version=21 | entries=5
+1761308345747 | REPLICATE_APPLY | version=22 | entries=5
+1761308345747 | REPLICATE_SEND | toPort=5199 | version=21 | entries=5
+1761308345749 | REPLICATE_SEND | toPort=5199 | version=22 | entries=5
+1761308345749 | REPLICATE_APPLY | version=25 | entries=5
+1761308345751 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
+1761308345751 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
+1761308345752 | REPLICATE_APPLY | version=21 | entries=5
+1761308345752 | REPLICATE_APPLY | version=22 | entries=5
+1761308345752 | REPLICATE_SEND | toPort=5299 | version=21 | entries=5
+1761308345753 | REPLICATE_APPLY | version=25 | entries=5
+1761308345753 | REPLICATE_SEND | toPort=5299 | version=22 | entries=5
+1761308345753 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
+1761308345753 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
+1761308345754 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
+1761308345756 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
+1761308346685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308347246 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308347246}
+1761308347246 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308347246}
+1761308347247 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308347246}
+1761308347249 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308347247}
+1761308347247 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308347247}
+1761308347253 | REPLICATE_APPLY | version=30 | entries=5
+1761308347255 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
+1761308347256 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
+1761308347256 | REPLICATE_SEND | toPort=5199 | version=29 | entries=5
+1761308347256 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
+1761308347259 | REPLICATE_APPLY | version=30 | entries=5
+1761308347260 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
+1761308347261 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
+1761308347261 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
+1761308347261 | REPLICATE_SEND | toPort=5299 | version=29 | entries=5
+1761308347264 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
+1761308347267 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
+1761308348684 | LEADER_HEARTBEAT | leaderPort=5299
+1761308348753 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308348752}
+1761308348755 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308348753}
+1761308348755 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308348755}
+1761308348758 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308348756}
+1761308348758 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308348756}
+1761308348760 | REPLICATE_APPLY | version=33 | entries=5
+1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
+1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
+1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
+1761308348762 | REPLICATE_APPLY | version=35 | entries=5
+1761308348764 | REPLICATE_SEND | toPort=5199 | version=35 | entries=5
+1761308348764 | REPLICATE_APPLY | version=33 | entries=5
+1761308348765 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
+1761308348765 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
+1761308348766 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
+1761308348766 | REPLICATE_APPLY | version=35 | entries=5
+1761308348771 | REPLICATE_SEND | toPort=5299 | version=35 | entries=5
+1761308348771 | REPLICATE_SEND | toPort=5199 | version=35 | entries=5
+1761308348774 | REPLICATE_SEND | toPort=5299 | version=35 | entries=5
+1761308349882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308350185 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308350258 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308350258}
+1761308350259 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308350258}
+1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308350259}
+1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308350260}
+1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308350260}
+1761308350261 | REPLICATE_APPLY | version=38 | entries=5
+1761308350263 | REPLICATE_SEND | toPort=5199 | version=38 | entries=5
+1761308350263 | REPLICATE_SEND | toPort=5199 | version=37 | entries=5
+1761308350263 | REPLICATE_SEND | toPort=5199 | version=38 | entries=5
+1761308350263 | REPLICATE_APPLY | version=40 | entries=5
+1761308350266 | REPLICATE_SEND | toPort=5199 | version=40 | entries=5
+1761308350267 | REPLICATE_APPLY | version=38 | entries=5
+1761308350268 | REPLICATE_SEND | toPort=5299 | version=37 | entries=5
+1761308350268 | REPLICATE_SEND | toPort=5299 | version=38 | entries=5
+1761308350268 | REPLICATE_SEND | toPort=5299 | version=38 | entries=5
+1761308350269 | REPLICATE_APPLY | version=40 | entries=5
+1761308350271 | REPLICATE_SEND | toPort=5299 | version=40 | entries=5
+1761308350274 | REPLICATE_SEND | toPort=5199 | version=40 | entries=5
+1761308350276 | REPLICATE_SEND | toPort=5299 | version=40 | entries=5
+1761308350687 | LEADER_HEARTBEAT | leaderPort=5299
+1761308350689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308351763 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308351763}
+1761308351763 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308351763}
+1761308351764 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308351764}
+1761308351765 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308351765}
+1761308351766 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308351765}
+1761308351767 | REPLICATE_APPLY | version=43 | entries=5
+1761308351769 | REPLICATE_SEND | toPort=5199 | version=43 | entries=5
+1761308351769 | REPLICATE_APPLY | version=45 | entries=5
+1761308351770 | REPLICATE_SEND | toPort=5199 | version=45 | entries=5
+1761308351770 | REPLICATE_SEND | toPort=5199 | version=44 | entries=5
+1761308351770 | REPLICATE_SEND | toPort=5199 | version=43 | entries=5
+1761308351773 | REPLICATE_APPLY | version=43 | entries=5
+1761308351774 | REPLICATE_APPLY | version=44 | entries=5
+1761308351774 | REPLICATE_SEND | toPort=5299 | version=43 | entries=5
+1761308351775 | REPLICATE_SEND | toPort=5299 | version=44 | entries=5
+1761308351775 | REPLICATE_APPLY | version=45 | entries=5
+1761308351777 | REPLICATE_SEND | toPort=5199 | version=45 | entries=5
+1761308351777 | REPLICATE_SEND | toPort=5299 | version=43 | entries=5
+1761308351777 | REPLICATE_SEND | toPort=5299 | version=45 | entries=5
+1761308351783 | REPLICATE_SEND | toPort=5299 | version=45 | entries=5
+1761308352686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308353268 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308353267}
+1761308353268 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308353267}
+1761308353269 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308353268}
+1761308353270 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308353270}
+1761308353271 | REPLICATE_APPLY | version=48 | entries=5
+1761308353271 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308353270}
+1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
+1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
+1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
+1761308353273 | REPLICATE_APPLY | version=50 | entries=5
+1761308353274 | REPLICATE_SEND | toPort=5199 | version=50 | entries=5
+1761308353275 | REPLICATE_APPLY | version=48 | entries=5
+1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
+1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
+1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
+1761308353277 | REPLICATE_APPLY | version=50 | entries=5
+1761308353279 | REPLICATE_SEND | toPort=5299 | version=50 | entries=5
+1761308353280 | REPLICATE_SEND | toPort=5199 | version=50 | entries=5
+1761308353283 | REPLICATE_SEND | toPort=5299 | version=50 | entries=5
+1761308354687 | LEADER_HEARTBEAT | leaderPort=5299
+1761308354771 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308354771}
+1761308354771 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308354771}
+1761308354772 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308354771}
+1761308354774 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308354774}
+1761308354774 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308354774}
+1761308354776 | REPLICATE_APPLY | version=53 | entries=5
+1761308354778 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
+1761308354778 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
+1761308354779 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
+1761308354780 | REPLICATE_APPLY | version=55 | entries=5
+1761308354781 | REPLICATE_SEND | toPort=5199 | version=55 | entries=5
+1761308354782 | REPLICATE_APPLY | version=53 | entries=5
+1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
+1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
+1761308354784 | REPLICATE_APPLY | version=55 | entries=5
+1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
+1761308354786 | REPLICATE_SEND | toPort=5299 | version=55 | entries=5
+1761308354787 | REPLICATE_SEND | toPort=5199 | version=55 | entries=5
+1761308354791 | REPLICATE_SEND | toPort=5299 | version=55 | entries=5
+1761308354882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308355187 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308355687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308356274}
+1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308356275}
+1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308356275}
+1761308356275 | REPLICATE_APPLY | version=56 | entries=5
+1761308356275 | REPLICATE_SEND | toPort=5199 | version=56 | entries=5
+1761308356277 | REPLICATE_APPLY | version=58 | entries=5
+1761308356277 | REPLICATE_APPLY | version=56 | entries=5
+1761308356278 | REPLICATE_SEND | toPort=5199 | version=58 | entries=5
+1761308356278 | REPLICATE_SEND | toPort=5299 | version=56 | entries=5
+1761308356278 | REPLICATE_SEND | toPort=5199 | version=58 | entries=5
+1761308356279 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308356279}
+1761308356280 | REPLICATE_APPLY | version=58 | entries=5
+1761308356280 | REPLICATE_SEND | toPort=5299 | version=58 | entries=5
+1761308356280 | REPLICATE_SEND | toPort=5299 | version=58 | entries=5
+1761308356280 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308356280}
+1761308356281 | REPLICATE_APPLY | version=59 | entries=5
+1761308356281 | REPLICATE_SEND | toPort=5199 | version=59 | entries=5
+1761308356282 | REPLICATE_APPLY | version=60 | entries=5
+1761308356283 | REPLICATE_SEND | toPort=5199 | version=60 | entries=5
+1761308356283 | REPLICATE_APPLY | version=59 | entries=5
+1761308356283 | REPLICATE_SEND | toPort=5299 | version=59 | entries=5
+1761308356283 | REPLICATE_APPLY | version=60 | entries=5
+1761308356284 | REPLICATE_SEND | toPort=5299 | version=60 | entries=5
+1761308356688 | LEADER_HEARTBEAT | leaderPort=5299
+1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308357777}
+1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308357777}
+1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308357777}
+1761308357783 | REPLICATE_APPLY | version=63 | entries=5
+1761308357784 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
+1761308357784 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
+1761308357785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308357785}
+1761308357785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308357785}
+1761308357786 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
+1761308357785 | REPLICATE_APPLY | version=63 | entries=5
+1761308357787 | REPLICATE_APPLY | version=64 | entries=5
+1761308357787 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
+1761308357787 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
+1761308357789 | REPLICATE_SEND | toPort=5199 | version=64 | entries=5
+1761308357790 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
+1761308357791 | REPLICATE_APPLY | version=65 | entries=5
+1761308357791 | REPLICATE_SEND | toPort=5199 | version=65 | entries=5
+1761308357791 | REPLICATE_APPLY | version=64 | entries=5
+1761308357792 | REPLICATE_SEND | toPort=5299 | version=64 | entries=5
+1761308357793 | REPLICATE_APPLY | version=65 | entries=5
+1761308357793 | REPLICATE_SEND | toPort=5299 | version=65 | entries=5
+1761308358686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308359281 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308359281}
+1761308359283 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308359283}
+1761308359284 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308359283}
+1761308359285 | REPLICATE_APPLY | version=67 | entries=5
+1761308359285 | REPLICATE_SEND | toPort=5199 | version=67 | entries=5
+1761308359285 | REPLICATE_SEND | toPort=5199 | version=67 | entries=5
+1761308359285 | REPLICATE_APPLY | version=68 | entries=5
+1761308359286 | REPLICATE_SEND | toPort=5199 | version=68 | entries=5
+1761308359286 | REPLICATE_APPLY | version=67 | entries=5
+1761308359287 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308359286}
+1761308359287 | REPLICATE_SEND | toPort=5299 | version=67 | entries=5
+1761308359287 | REPLICATE_SEND | toPort=5299 | version=67 | entries=5
+1761308359287 | REPLICATE_APPLY | version=68 | entries=5
+1761308359289 | REPLICATE_SEND | toPort=5299 | version=68 | entries=5
+1761308359289 | REPLICATE_APPLY | version=69 | entries=5
+1761308359290 | REPLICATE_SEND | toPort=5199 | version=69 | entries=5
+1761308359291 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308359290}
+1761308359292 | REPLICATE_APPLY | version=69 | entries=5
+1761308359292 | REPLICATE_SEND | toPort=5299 | version=69 | entries=5
+1761308359293 | REPLICATE_APPLY | version=70 | entries=5
+1761308359293 | REPLICATE_SEND | toPort=5199 | version=70 | entries=5
+1761308359295 | REPLICATE_APPLY | version=70 | entries=5
+1761308359295 | REPLICATE_SEND | toPort=5299 | version=70 | entries=5
+1761308359880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308360186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308360686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308360688 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308360784 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308360783}
+1761308360785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308360785}
+1761308360786 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308360785}
+1761308360786 | REPLICATE_APPLY | version=71 | entries=5
+1761308360787 | REPLICATE_SEND | toPort=5199 | version=71 | entries=5
+1761308360787 | REPLICATE_APPLY | version=73 | entries=5
+1761308360788 | REPLICATE_SEND | toPort=5199 | version=73 | entries=5
+1761308360788 | REPLICATE_SEND | toPort=5199 | version=73 | entries=5
+1761308360788 | REPLICATE_APPLY | version=71 | entries=5
+1761308360789 | REPLICATE_SEND | toPort=5299 | version=71 | entries=5
+1761308360790 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308360789}
+1761308360790 | REPLICATE_APPLY | version=73 | entries=5
+1761308360791 | REPLICATE_SEND | toPort=5299 | version=73 | entries=5
+1761308360791 | REPLICATE_SEND | toPort=5299 | version=73 | entries=5
+1761308360791 | REPLICATE_APPLY | version=74 | entries=5
+1761308360791 | REPLICATE_SEND | toPort=5199 | version=74 | entries=5
+1761308360793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308360793}
+1761308360793 | REPLICATE_APPLY | version=74 | entries=5
+1761308360796 | REPLICATE_SEND | toPort=5299 | version=74 | entries=5
+1761308360797 | REPLICATE_APPLY | version=75 | entries=5
+1761308360797 | REPLICATE_SEND | toPort=5199 | version=75 | entries=5
+1761308360798 | REPLICATE_APPLY | version=75 | entries=5
+1761308360799 | REPLICATE_SEND | toPort=5299 | version=75 | entries=5
+1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308362288}
+1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308362288}
+1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308362288}
+1761308362291 | REPLICATE_APPLY | version=78 | entries=5
+1761308362293 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
+1761308362293 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308362293}
+1761308362294 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
+1761308362295 | REPLICATE_APPLY | version=78 | entries=5
+1761308362296 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
+1761308362296 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
+1761308362296 | REPLICATE_APPLY | version=79 | entries=5
+1761308362296 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
+1761308362299 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308362297}
+1761308362299 | REPLICATE_SEND | toPort=5199 | version=79 | entries=5
+1761308362299 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
+1761308362301 | REPLICATE_APPLY | version=80 | entries=5
+1761308362301 | REPLICATE_SEND | toPort=5199 | version=80 | entries=5
+1761308362301 | REPLICATE_APPLY | version=79 | entries=5
+1761308362302 | REPLICATE_SEND | toPort=5299 | version=79 | entries=5
+1761308362303 | REPLICATE_APPLY | version=80 | entries=5
+1761308362304 | REPLICATE_SEND | toPort=5299 | version=80 | entries=5
+1761308362684 | LEADER_HEARTBEAT | leaderPort=5299
+1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308363792}
+1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308363793}
+1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308363793}
+1761308363795 | REPLICATE_APPLY | version=83 | entries=5
+1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
+1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
+1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
+1761308363797 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308363796}
+1761308363799 | REPLICATE_APPLY | version=83 | entries=5
+1761308363800 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
+1761308363800 | REPLICATE_APPLY | version=84 | entries=5
+1761308363800 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
+1761308363801 | REPLICATE_SEND | toPort=5199 | version=84 | entries=5
+1761308363801 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
+1761308363801 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308363801}
+1761308363805 | REPLICATE_APPLY | version=84 | entries=5
+1761308363805 | REPLICATE_APPLY | version=85 | entries=5
+1761308363806 | REPLICATE_SEND | toPort=5299 | version=84 | entries=5
+1761308363806 | REPLICATE_SEND | toPort=5199 | version=85 | entries=5
+1761308363807 | REPLICATE_APPLY | version=85 | entries=5
+1761308363807 | REPLICATE_SEND | toPort=5299 | version=85 | entries=5
+1761308364687 | LEADER_HEARTBEAT | leaderPort=5299
+1761308364881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308365186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308365296 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308365296}
+1761308365296 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308365296}
+1761308365297 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308365297}
+1761308365299 | REPLICATE_APPLY | version=87 | entries=5
+1761308365300 | REPLICATE_SEND | toPort=5199 | version=87 | entries=5
+1761308365300 | REPLICATE_APPLY | version=88 | entries=5
+1761308365301 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308365300}
+1761308365301 | REPLICATE_APPLY | version=87 | entries=5
+1761308365301 | REPLICATE_SEND | toPort=5199 | version=88 | entries=5
+1761308365301 | REPLICATE_SEND | toPort=5199 | version=88 | entries=5
+1761308365303 | REPLICATE_SEND | toPort=5299 | version=87 | entries=5
+1761308365304 | REPLICATE_APPLY | version=89 | entries=5
+1761308365304 | REPLICATE_SEND | toPort=5199 | version=89 | entries=5
+1761308365304 | REPLICATE_APPLY | version=88 | entries=5
+1761308365305 | REPLICATE_SEND | toPort=5299 | version=88 | entries=5
+1761308365305 | REPLICATE_APPLY | version=89 | entries=5
+1761308365305 | REPLICATE_SEND | toPort=5299 | version=88 | entries=5
+1761308365306 | REPLICATE_SEND | toPort=5299 | version=89 | entries=5
+1761308365307 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308365307}
+1761308365308 | REPLICATE_APPLY | version=90 | entries=5
+1761308365309 | REPLICATE_SEND | toPort=5199 | version=90 | entries=5
+1761308365310 | REPLICATE_APPLY | version=90 | entries=5
+1761308365310 | REPLICATE_SEND | toPort=5299 | version=90 | entries=5
+1761308365687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308366685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308366799 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308366799}
+1761308366800 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308366799}
+1761308366799 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308366799}
+1761308366804 | REPLICATE_APPLY | version=93 | entries=5
+1761308366804 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308366804}
+1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
+1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
+1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
+1761308366806 | REPLICATE_APPLY | version=93 | entries=5
+1761308366807 | REPLICATE_APPLY | version=94 | entries=5
+1761308366807 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
+1761308366807 | REPLICATE_SEND | toPort=5199 | version=94 | entries=5
+1761308366809 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
+1761308366809 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
+1761308366810 | REPLICATE_APPLY | version=94 | entries=5
+1761308366810 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308366810}
+1761308366810 | REPLICATE_SEND | toPort=5299 | version=94 | entries=5
+1761308366811 | REPLICATE_APPLY | version=95 | entries=5
+1761308366811 | REPLICATE_SEND | toPort=5199 | version=95 | entries=5
+1761308366812 | REPLICATE_APPLY | version=95 | entries=5
+1761308366812 | REPLICATE_SEND | toPort=5299 | version=95 | entries=5
+1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308368304}
+1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308368304}
+1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308368304}
+1761308368307 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308368306}
+1761308368307 | REPLICATE_APPLY | version=98 | entries=5
+1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
+1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
+1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
+1761308368309 | REPLICATE_APPLY | version=99 | entries=5
+1761308368310 | REPLICATE_SEND | toPort=5199 | version=99 | entries=5
+1761308368312 | REPLICATE_APPLY | version=98 | entries=5
+1761308368312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308368312}
+1761308368313 | REPLICATE_APPLY | version=99 | entries=5
+1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
+1761308368313 | REPLICATE_SEND | toPort=5299 | version=99 | entries=5
+1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
+1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
+1761308368315 | REPLICATE_APPLY | version=100 | entries=5
+1761308368315 | REPLICATE_SEND | toPort=5199 | version=100 | entries=5
+1761308368316 | REPLICATE_APPLY | version=100 | entries=5
+1761308368316 | REPLICATE_SEND | toPort=5299 | version=100 | entries=5
+1761308368686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308369807}
+1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308369807}
+1761308369809 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308369808}
+1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308369807}
+1761308369810 | REPLICATE_APPLY | version=104 | entries=5
+1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
+1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
+1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
+1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
+1761308369813 | REPLICATE_APPLY | version=104 | entries=5
+1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
+1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
+1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
+1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
+1761308369814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308369813}
+1761308369816 | REPLICATE_APPLY | version=105 | entries=5
+1761308369816 | REPLICATE_SEND | toPort=5199 | version=105 | entries=5
+1761308369817 | REPLICATE_APPLY | version=105 | entries=5
+1761308369818 | REPLICATE_SEND | toPort=5299 | version=105 | entries=5
+1761308369881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308370185 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308370684 | LEADER_HEARTBEAT | leaderPort=5299
+1761308370686 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308371311}
+1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308371311}
+1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308371311}
+1761308371313 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308371313}
+1761308371314 | REPLICATE_APPLY | version=108 | entries=5
+1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
+1761308371316 | REPLICATE_APPLY | version=109 | entries=5
+1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
+1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
+1761308371316 | REPLICATE_SEND | toPort=5199 | version=109 | entries=5
+1761308371316 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308371316}
+1761308371317 | REPLICATE_APPLY | version=108 | entries=5
+1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
+1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
+1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
+1761308371318 | REPLICATE_APPLY | version=109 | entries=5
+1761308371319 | REPLICATE_SEND | toPort=5299 | version=109 | entries=5
+1761308371319 | REPLICATE_APPLY | version=110 | entries=5
+1761308371319 | REPLICATE_SEND | toPort=5199 | version=110 | entries=5
+1761308371321 | REPLICATE_APPLY | version=110 | entries=5
+1761308371321 | REPLICATE_SEND | toPort=5299 | version=110 | entries=5
+1761308372683 | LEADER_HEARTBEAT | leaderPort=5299
+1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308372814}
+1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308372814}
+1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308372814}
+1761308372816 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308372816}
+1761308372816 | REPLICATE_APPLY | version=113 | entries=5
+1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
+1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
+1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
+1761308372817 | REPLICATE_APPLY | version=114 | entries=5
+1761308372817 | REPLICATE_SEND | toPort=5199 | version=114 | entries=5
+1761308372817 | REPLICATE_APPLY | version=113 | entries=5
+1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
+1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
+1761308372818 | REPLICATE_APPLY | version=114 | entries=5
+1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
+1761308372818 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308372818}
+1761308372819 | REPLICATE_SEND | toPort=5299 | version=114 | entries=5
+1761308372819 | REPLICATE_APPLY | version=115 | entries=5
+1761308372819 | REPLICATE_SEND | toPort=5199 | version=115 | entries=5
+1761308372820 | REPLICATE_APPLY | version=115 | entries=5
+1761308372820 | REPLICATE_SEND | toPort=5299 | version=115 | entries=5
+1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308374317}
+1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308374317}
+1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308374317}
+1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308374317}
+1761308374319 | REPLICATE_APPLY | version=119 | entries=5
+1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
+1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
+1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
+1761308374320 | REPLICATE_APPLY | version=119 | entries=5
+1761308374320 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
+1761308374320 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308374320}
+1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
+1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
+1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
+1761308374321 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
+1761308374322 | REPLICATE_APPLY | version=120 | entries=5
+1761308374322 | REPLICATE_SEND | toPort=5199 | version=120 | entries=5
+1761308374323 | REPLICATE_APPLY | version=120 | entries=5
+1761308374323 | REPLICATE_SEND | toPort=5299 | version=120 | entries=5
+1761308374683 | LEADER_HEARTBEAT | leaderPort=5299
+1761308374880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308375184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308375687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308375819}
+1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308375819}
+1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308375819}
+1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308375819}
+1761308375823 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308375823}
+1761308375823 | REPLICATE_APPLY | version=124 | entries=5
+1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
+1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
+1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
+1761308375825 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
+1761308375827 | REPLICATE_APPLY | version=124 | entries=5
+1761308375829 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
+1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
+1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
+1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
+1761308375831 | REPLICATE_APPLY | version=125 | entries=5
+1761308375831 | REPLICATE_SEND | toPort=5199 | version=125 | entries=5
+1761308375832 | REPLICATE_APPLY | version=125 | entries=5
+1761308375832 | REPLICATE_SEND | toPort=5299 | version=125 | entries=5
+1761308376685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308377324}
+1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308377324}
+1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308377324}
+1761308377326 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308377325}
+1761308377325 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308377324}
+1761308377327 | REPLICATE_APPLY | version=130 | entries=5
+1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
+1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
+1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
+1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
+1761308377331 | REPLICATE_APPLY | version=130 | entries=5
+1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
+1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
+1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
+1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
+1761308377335 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
+1761308377337 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
+1761308378689 | LEADER_HEARTBEAT | leaderPort=5299
+1761308378829 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308378828}
+1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308378830}
+1761308378831 | REPLICATE_APPLY | version=131 | entries=5
+1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308378829}
+1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308378830}
+1761308378832 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308378831}
+1761308378832 | REPLICATE_SEND | toPort=5199 | version=131 | entries=5
+1761308378833 | REPLICATE_APPLY | version=135 | entries=5
+1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
+1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
+1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
+1761308378833 | REPLICATE_APPLY | version=131 | entries=5
+1761308378836 | REPLICATE_SEND | toPort=5299 | version=131 | entries=5
+1761308378837 | REPLICATE_APPLY | version=135 | entries=5
+1761308378837 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
+1761308378837 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
+1761308378839 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
+1761308378839 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
+1761308378841 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
+1761308379881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308380184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308380333 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308380332}
+1761308380334 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308380333}
+1761308380334 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308380333}
+1761308380334 | REPLICATE_APPLY | version=136 | entries=5
+1761308380335 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308380334}
+1761308380335 | REPLICATE_SEND | toPort=5199 | version=136 | entries=5
+1761308380335 | REPLICATE_APPLY | version=138 | entries=5
+1761308380335 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308380335}
+1761308380336 | REPLICATE_APPLY | version=139 | entries=5
+1761308380336 | REPLICATE_APPLY | version=136 | entries=5
+1761308380336 | REPLICATE_SEND | toPort=5199 | version=138 | entries=5
+1761308380337 | REPLICATE_SEND | toPort=5199 | version=139 | entries=5
+1761308380337 | REPLICATE_SEND | toPort=5199 | version=139 | entries=5
+1761308380339 | REPLICATE_SEND | toPort=5299 | version=136 | entries=5
+1761308380340 | REPLICATE_APPLY | version=138 | entries=5
+1761308380340 | REPLICATE_SEND | toPort=5299 | version=138 | entries=5
+1761308380341 | REPLICATE_APPLY | version=140 | entries=5
+1761308380341 | REPLICATE_APPLY | version=139 | entries=5
+1761308380341 | REPLICATE_SEND | toPort=5199 | version=140 | entries=5
+1761308380343 | REPLICATE_SEND | toPort=5299 | version=139 | entries=5
+1761308380343 | REPLICATE_SEND | toPort=5299 | version=139 | entries=5
+1761308380344 | REPLICATE_APPLY | version=140 | entries=5
+1761308380345 | REPLICATE_SEND | toPort=5299 | version=140 | entries=5
+1761308380684 | LEADER_HEARTBEAT | leaderPort=5299
+1761308380685 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308381835}
+1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308381835}
+1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308381835}
+1761308381837 | REPLICATE_APPLY | version=143 | entries=5
+1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
+1761308381837 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308381837}
+1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
+1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
+1761308381837 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308381837}
+1761308381840 | REPLICATE_APPLY | version=143 | entries=5
+1761308381840 | REPLICATE_APPLY | version=145 | entries=5
+1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
+1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
+1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
+1761308381841 | REPLICATE_SEND | toPort=5199 | version=145 | entries=5
+1761308381841 | REPLICATE_SEND | toPort=5199 | version=145 | entries=5
+1761308381841 | REPLICATE_APPLY | version=145 | entries=5
+1761308381842 | REPLICATE_SEND | toPort=5299 | version=145 | entries=5
+1761308381842 | REPLICATE_SEND | toPort=5299 | version=145 | entries=5
+1761308382685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308383338}
+1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308383338}
+1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308383338}
+1761308383340 | REPLICATE_APPLY | version=148 | entries=5
+1761308383340 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
+1761308383342 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
+1761308383343 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308383342}
+1761308383343 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308383342}
+1761308383343 | REPLICATE_APPLY | version=148 | entries=5
+1761308383344 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
+1761308383344 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
+1761308383344 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
+1761308383345 | REPLICATE_APPLY | version=150 | entries=5
+1761308383346 | REPLICATE_SEND | toPort=5199 | version=150 | entries=5
+1761308383346 | REPLICATE_SEND | toPort=5199 | version=150 | entries=5
+1761308383346 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
+1761308383346 | REPLICATE_APPLY | version=150 | entries=5
+1761308383347 | REPLICATE_SEND | toPort=5299 | version=150 | entries=5
+1761308383347 | REPLICATE_SEND | toPort=5299 | version=150 | entries=5
+1761308384685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308384841 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308384841}
+1761308384842 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308384841}
+1761308384842 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308384841}
+1761308384843 | REPLICATE_APPLY | version=152 | entries=5
+1761308384844 | REPLICATE_SEND | toPort=5199 | version=152 | entries=5
+1761308384844 | REPLICATE_APPLY | version=153 | entries=5
+1761308384845 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308384845}
+1761308384846 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308384845}
+1761308384846 | REPLICATE_SEND | toPort=5199 | version=153 | entries=5
+1761308384846 | REPLICATE_SEND | toPort=5199 | version=153 | entries=5
+1761308384846 | REPLICATE_APPLY | version=152 | entries=5
+1761308384847 | REPLICATE_SEND | toPort=5299 | version=152 | entries=5
+1761308384848 | REPLICATE_APPLY | version=153 | entries=5
+1761308384848 | REPLICATE_APPLY | version=155 | entries=5
+1761308384848 | REPLICATE_SEND | toPort=5299 | version=153 | entries=5
+1761308384850 | REPLICATE_SEND | toPort=5299 | version=153 | entries=5
+1761308384850 | REPLICATE_SEND | toPort=5199 | version=155 | entries=5
+1761308384850 | REPLICATE_SEND | toPort=5199 | version=155 | entries=5
+1761308384851 | REPLICATE_APPLY | version=155 | entries=5
+1761308384851 | REPLICATE_SEND | toPort=5299 | version=155 | entries=5
+1761308384851 | REPLICATE_SEND | toPort=5299 | version=155 | entries=5
+1761308384880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308385186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308385688 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761308386346 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308386346}
+1761308386346 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308386346}
+1761308386347 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308386346}
+1761308386349 | REPLICATE_APPLY | version=158 | entries=5
+1761308386349 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308386348}
+1761308386349 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
+1761308386349 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
+1761308386350 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
+1761308386350 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308386350}
+1761308386351 | REPLICATE_APPLY | version=159 | entries=5
+1761308386351 | REPLICATE_APPLY | version=158 | entries=5
+1761308386351 | REPLICATE_SEND | toPort=5199 | version=159 | entries=5
+1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
+1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
+1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
+1761308386354 | REPLICATE_APPLY | version=159 | entries=5
+1761308386356 | REPLICATE_SEND | toPort=5299 | version=159 | entries=5
+1761308386357 | REPLICATE_APPLY | version=160 | entries=5
+1761308386358 | REPLICATE_SEND | toPort=5199 | version=160 | entries=5
+1761308386360 | REPLICATE_APPLY | version=160 | entries=5
+1761308386360 | REPLICATE_SEND | toPort=5299 | version=160 | entries=5
+1761308386683 | LEADER_HEARTBEAT | leaderPort=5299
+1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308387849}
+1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308387848}
+1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308387849}
+1761308387851 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308387850}
+1761308387851 | REPLICATE_APPLY | version=163 | entries=5
+1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
+1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
+1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
+1761308387853 | REPLICATE_APPLY | version=164 | entries=5
+1761308387854 | REPLICATE_SEND | toPort=5199 | version=164 | entries=5
+1761308387855 | REPLICATE_APPLY | version=163 | entries=5
+1761308387855 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308387855}
+1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
+1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
+1761308387856 | REPLICATE_APPLY | version=164 | entries=5
+1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
+1761308387860 | REPLICATE_SEND | toPort=5299 | version=164 | entries=5
+1761308387861 | REPLICATE_APPLY | version=165 | entries=5
+1761308387861 | REPLICATE_SEND | toPort=5199 | version=165 | entries=5
+1761308387865 | REPLICATE_APPLY | version=165 | entries=5
+1761308387865 | REPLICATE_SEND | toPort=5299 | version=165 | entries=5
+1761308388686 | LEADER_HEARTBEAT | leaderPort=5299
+1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308389353}
+1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308389353}
+1761308389354 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308389354}
+1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308389353}
+1761308389356 | REPLICATE_APPLY | version=169 | entries=5
+1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
+1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
+1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
+1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
+1761308389360 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308389360}
+1761308389361 | REPLICATE_APPLY | version=169 | entries=5
+1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
+1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
+1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
+1761308389363 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
+1761308389366 | REPLICATE_APPLY | version=170 | entries=5
+1761308389367 | REPLICATE_SEND | toPort=5199 | version=170 | entries=5
+1761308389368 | REPLICATE_APPLY | version=170 | entries=5
+1761308389369 | REPLICATE_SEND | toPort=5299 | version=170 | entries=5
+1761308389881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761308390184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761308390685 | LEADER_HEARTBEAT | leaderPort=5299
+1761308390689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761308390857 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308390857}
+1761308390857 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308390857}
+1761308390860 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308390859}
+1761308390860 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308390860}
+1761308390860 | REPLICATE_APPLY | version=172 | entries=5
+1761308390862 | REPLICATE_SEND | toPort=5199 | version=172 | entries=5
+1761308390862 | REPLICATE_SEND | toPort=5199 | version=172 | entries=5
+1761308390863 | REPLICATE_APPLY | version=174 | entries=5
+1761308390863 | REPLICATE_SEND | toPort=5199 | version=174 | entries=5
+1761308390863 | REPLICATE_SEND | toPort=5199 | version=174 | entries=5
+1761308390863 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308390863}
+1761308390864 | REPLICATE_APPLY | version=172 | entries=5
+1761308390865 | REPLICATE_SEND | toPort=5299 | version=172 | entries=5
+1761308390865 | REPLICATE_SEND | toPort=5299 | version=172 | entries=5
+1761308390865 | REPLICATE_APPLY | version=174 | entries=5
+1761308390867 | REPLICATE_SEND | toPort=5299 | version=174 | entries=5
+1761308390867 | REPLICATE_SEND | toPort=5299 | version=174 | entries=5
+1761308390868 | REPLICATE_APPLY | version=175 | entries=5
+1761308390869 | REPLICATE_SEND | toPort=5199 | version=175 | entries=5
+1761308390871 | REPLICATE_APPLY | version=175 | entries=5
+1761308390871 | REPLICATE_SEND | toPort=5299 | version=175 | entries=5
+1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308392361}
+1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308392361}
+1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308392361}
+1761308392364 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308392363}
+1761308392364 | REPLICATE_APPLY | version=178 | entries=5
+1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
+1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
+1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
+1761308392366 | REPLICATE_APPLY | version=178 | entries=5
+1761308392367 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
+1761308392367 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
+1761308392367 | REPLICATE_APPLY | version=179 | entries=5
+1761308392367 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308392367}
+1761308392369 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
+1761308392369 | REPLICATE_SEND | toPort=5199 | version=179 | entries=5
+1761308392370 | REPLICATE_APPLY | version=180 | entries=5
+1761308392371 | REPLICATE_SEND | toPort=5199 | version=180 | entries=5
+1761308392371 | REPLICATE_APPLY | version=179 | entries=5
+1761308392371 | REPLICATE_SEND | toPort=5299 | version=179 | entries=5
+1761308392372 | REPLICATE_APPLY | version=180 | entries=5
+1761308392372 | REPLICATE_SEND | toPort=5299 | version=180 | entries=5
+1761308392684 | LEADER_HEARTBEAT | leaderPort=5299
