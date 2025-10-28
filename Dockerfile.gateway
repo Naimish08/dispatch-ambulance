@@ -1,0 +1,23 @@
+# Multi-stage build for the HTTP Gateway
+FROM eclipse-temurin:17-jdk AS build
+WORKDIR /app
+# Copy source files
+COPY src /app/src
+# Compile only the gateway and required classes by placing classpath to src
+# Note: using src as both sourcepath and classpath so imports resolve.
+RUN javac -sourcepath /app/src -classpath /app/src -d /app/out \
+    /app/src/main/java/gateway/HttpGateway.java \
+    /app/src/main/java/client/Request.java \
+    /app/src/main/java/utils/Constants.java \
+    /app/src/main/java/dispatch_server/DispatchService.java \
+    /app/src/main/java/ambulance_node/Heartbeat.java
+
+FROM eclipse-temurin:17-jre AS runtime
+WORKDIR /app
+COPY --from=build /app/out /app/out
+EXPOSE 8081
+ENV HTTP_PORT=8081
+# RMI target defaults; override per container
+ENV RMI_HOST=host.docker.internal
+ENV RMI_PORT=5099
+CMD ["java", "-cp", "/app/out", "gateway.HttpGateway"]

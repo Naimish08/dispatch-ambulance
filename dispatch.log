@@ -1,815 +1,1549 @@
-1761308339914 | SERVER_STARTED | id=0 | port=5099
-1761308339911 | LEADER_ELECTED | leaderPort=5299
-1761308340183 | SERVER_STARTED | id=1 | port=5199
-1761308340183 | LEADER_ELECTED | leaderPort=5299
-1761308340194 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=1
-1761308340686 | SERVER_STARTED | id=2 | port=5299
-1761308340689 | LEADER_HEARTBEAT | leaderPort=5299
-1761308340689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308341211}
-1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308341219}
-1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308341218}
-1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308341219}
-1761308341226 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308341220}
-1761308341283 | REPLICATE_APPLY | version=5 | entries=5
-1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
-1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
-1761308341291 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
-1761308341292 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
-1761308341295 | REPLICATE_APPLY | version=5 | entries=5
-1761308341296 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
-1761308341296 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
-1761308341297 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
-1761308341297 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
-1761308341299 | REPLICATE_SEND | toPort=5199 | version=5 | entries=5
-1761308341301 | REPLICATE_SEND | toPort=5299 | version=5 | entries=5
-1761308342687 | LEADER_HEARTBEAT | leaderPort=5299
-1761308342731 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308342731}
-1761308342731 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308342731}
-1761308342733 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308342731}
-1761308342733 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308342731}
-1761308342734 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308342733}
-1761308342735 | REPLICATE_APPLY | version=7 | entries=5
-1761308342736 | REPLICATE_SEND | toPort=5199 | version=7 | entries=5
-1761308342736 | REPLICATE_APPLY | version=9 | entries=5
-1761308342737 | REPLICATE_APPLY | version=10 | entries=5
-1761308342737 | REPLICATE_SEND | toPort=5199 | version=9 | entries=5
-1761308342739 | REPLICATE_SEND | toPort=5199 | version=7 | entries=5
-1761308342739 | REPLICATE_SEND | toPort=5199 | version=10 | entries=5
-1761308342741 | REPLICATE_APPLY | version=7 | entries=5
-1761308342742 | REPLICATE_SEND | toPort=5299 | version=7 | entries=5
-1761308342742 | REPLICATE_APPLY | version=9 | entries=5
-1761308342744 | REPLICATE_SEND | toPort=5299 | version=9 | entries=5
-1761308342744 | REPLICATE_SEND | toPort=5299 | version=7 | entries=5
-1761308342745 | REPLICATE_APPLY | version=10 | entries=5
-1761308342746 | REPLICATE_SEND | toPort=5299 | version=10 | entries=5
-1761308342746 | REPLICATE_SEND | toPort=5199 | version=10 | entries=5
-1761308342751 | REPLICATE_SEND | toPort=5299 | version=10 | entries=5
-1761308344236 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308344235}
-1761308344237 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308344237}
-1761308344237 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308344236}
-1761308344239 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308344237}
-1761308344239 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308344237}
-1761308344242 | REPLICATE_APPLY | version=15 | entries=5
-1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
-1761308344243 | REPLICATE_SEND | toPort=5199 | version=13 | entries=5
-1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
-1761308344243 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
-1761308344248 | REPLICATE_APPLY | version=15 | entries=5
-1761308344249 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
-1761308344250 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
-1761308344249 | REPLICATE_SEND | toPort=5299 | version=13 | entries=5
-1761308344250 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
-1761308344255 | REPLICATE_SEND | toPort=5199 | version=15 | entries=5
-1761308344259 | REPLICATE_SEND | toPort=5299 | version=15 | entries=5
-1761308344289 | ASSIGNED | req=REQ-3 | amb=AMB-5 | etaMin=109 | distKm=65.60
-1761308344289 | ASSIGNED | req=REQ-2 | amb=AMB-5 | etaMin=174 | distKm=104.23
-1761308344289 | ASSIGNED | req=REQ-0 | amb=AMB-5 | etaMin=141 | distKm=84.80
-1761308344290 | REPLICATE_SEND | toPort=5099 | version=16 | entries=5
-1761308344290 | REPLICATE_SEND | toPort=5099 | version=16 | entries=5
-1761308344290 | ASSIGNED | req=REQ-1 | amb=AMB-4 | etaMin=74 | distKm=44.53
-1761308344290 | REPLICATE_SEND | toPort=5199 | version=16 | entries=5
-1761308344291 | REPLICATE_APPLY | version=17 | entries=5
-1761308344292 | REPLICATE_SEND | toPort=5199 | version=17 | entries=5
-1761308344292 | REPLICATE_SEND | toPort=5199 | version=16 | entries=5
-1761308344292 | REPLICATE_SEND | toPort=5299 | version=16 | entries=5
-1761308344292 | LOAD_BALANCER | port=5099 | req=REQ-2 | res=Assigned AMB-5, ETA 174 min, distance 104.23 km
-1761308344292 | LOAD_BALANCER | port=5199 | req=REQ-0 | res=Assigned AMB-5, ETA 141 min, distance 84.80 km
-1761308344293 | REPLICATE_SEND | toPort=5299 | version=16 | entries=5
-1761308344292 | LOAD_BALANCER | port=5099 | req=REQ-1 | res=Assigned AMB-4, ETA 74 min, distance 44.53 km
-1761308344293 | LOAD_BALANCER | port=5299 | req=REQ-3 | res=Assigned AMB-5, ETA 109 min, distance 65.60 km
-1761308344294 | REPLICATE_APPLY | version=17 | entries=5
-1761308344298 | REPLICATE_SEND | toPort=5299 | version=17 | entries=5
-1761308344298 | ASSIGNED | req=REQ-4 | amb=AMB-3 | etaMin=209 | distKm=125.28
-1761308344299 | ASSIGNED | req=REQ-6 | amb=AMB-1 | etaMin=56 | distKm=33.73
-1761308344299 | LOAD_BALANCER | port=5199 | req=REQ-4 | res=Assigned AMB-3, ETA 209 min, distance 125.28 km
-1761308344300 | ASSIGNED | req=REQ-5 | amb=AMB-3 | etaMin=153 | distKm=92.03
-1761308344300 | ASSIGNED | req=REQ-7 | amb=AMB-1 | etaMin=139 | distKm=83.59
-1761308344300 | REPLICATE_SEND | toPort=5099 | version=18 | entries=5
-1761308344300 | LOAD_BALANCER | port=5099 | req=REQ-6 | res=Assigned AMB-1, ETA 56 min, distance 33.73 km
-1761308344301 | LOAD_BALANCER | port=5299 | req=REQ-5 | res=Assigned AMB-3, ETA 153 min, distance 92.03 km
-1761308344301 | LOAD_BALANCER | port=5199 | req=REQ-7 | res=Assigned AMB-1, ETA 139 min, distance 83.59 km
-1761308344302 | REPLICATE_APPLY | version=19 | entries=5
-1761308344302 | REPLICATE_SEND | toPort=5199 | version=18 | entries=5
-1761308344303 | ASSIGNED | req=REQ-8 | amb=AMB-2 | etaMin=209 | distKm=125.44
-1761308344304 | REPLICATE_SEND | toPort=5099 | version=18 | entries=5
-1761308344304 | REPLICATE_SEND | toPort=5099 | version=19 | entries=5
-1761308344305 | REPLICATE_SEND | toPort=5299 | version=18 | entries=5
-1761308344305 | LOAD_BALANCER | port=5299 | req=REQ-8 | res=Assigned AMB-2, ETA 209 min, distance 125.44 km
-1761308344305 | ASSIGNED | req=REQ-9 | amb=AMB-2 | etaMin=128 | distKm=76.96
-1761308344307 | REPLICATE_SEND | toPort=5299 | version=18 | entries=5
-1761308344307 | REPLICATE_APPLY | version=20 | entries=5
-1761308344307 | REPLICATE_SEND | toPort=5099 | version=19 | entries=5
-1761308344307 | LOAD_BALANCER | port=5099 | req=REQ-9 | res=Assigned AMB-2, ETA 128 min, distance 76.96 km
-1761308344307 | REPLICATE_SEND | toPort=5299 | version=19 | entries=5
-1761308344309 | REPLICATE_SEND | toPort=5199 | version=20 | entries=5
-1761308344309 | REPLICATE_SEND | toPort=5199 | version=18 | entries=5
-1761308344312 | REPLICATE_SEND | toPort=5199 | version=19 | entries=5
-1761308344314 | REPLICATE_APPLY | version=20 | entries=5
-1761308344315 | REPLICATE_SEND | toPort=5299 | version=20 | entries=5
-1761308344686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308344884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308345187 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308345690 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308345742 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308345741}
-1761308345743 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308345741}
-1761308345744 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308345744}
-1761308345744 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308345742}
-1761308345745 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308345743}
-1761308345746 | REPLICATE_APPLY | version=21 | entries=5
-1761308345747 | REPLICATE_APPLY | version=22 | entries=5
-1761308345747 | REPLICATE_SEND | toPort=5199 | version=21 | entries=5
-1761308345749 | REPLICATE_SEND | toPort=5199 | version=22 | entries=5
-1761308345749 | REPLICATE_APPLY | version=25 | entries=5
-1761308345751 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
-1761308345751 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
-1761308345752 | REPLICATE_APPLY | version=21 | entries=5
-1761308345752 | REPLICATE_APPLY | version=22 | entries=5
-1761308345752 | REPLICATE_SEND | toPort=5299 | version=21 | entries=5
-1761308345753 | REPLICATE_APPLY | version=25 | entries=5
-1761308345753 | REPLICATE_SEND | toPort=5299 | version=22 | entries=5
-1761308345753 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
-1761308345753 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
-1761308345754 | REPLICATE_SEND | toPort=5199 | version=25 | entries=5
-1761308345756 | REPLICATE_SEND | toPort=5299 | version=25 | entries=5
-1761308346685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308347246 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308347246}
-1761308347246 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308347246}
-1761308347247 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308347246}
-1761308347249 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308347247}
-1761308347247 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308347247}
-1761308347253 | REPLICATE_APPLY | version=30 | entries=5
-1761308347255 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
-1761308347256 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
-1761308347256 | REPLICATE_SEND | toPort=5199 | version=29 | entries=5
-1761308347256 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
-1761308347259 | REPLICATE_APPLY | version=30 | entries=5
-1761308347260 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
-1761308347261 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
-1761308347261 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
-1761308347261 | REPLICATE_SEND | toPort=5299 | version=29 | entries=5
-1761308347264 | REPLICATE_SEND | toPort=5199 | version=30 | entries=5
-1761308347267 | REPLICATE_SEND | toPort=5299 | version=30 | entries=5
-1761308348684 | LEADER_HEARTBEAT | leaderPort=5299
-1761308348753 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308348752}
-1761308348755 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308348753}
-1761308348755 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308348755}
-1761308348758 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308348756}
-1761308348758 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308348756}
-1761308348760 | REPLICATE_APPLY | version=33 | entries=5
-1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
-1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
-1761308348761 | REPLICATE_SEND | toPort=5199 | version=33 | entries=5
-1761308348762 | REPLICATE_APPLY | version=35 | entries=5
-1761308348764 | REPLICATE_SEND | toPort=5199 | version=35 | entries=5
-1761308348764 | REPLICATE_APPLY | version=33 | entries=5
-1761308348765 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
-1761308348765 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
-1761308348766 | REPLICATE_SEND | toPort=5299 | version=33 | entries=5
-1761308348766 | REPLICATE_APPLY | version=35 | entries=5
-1761308348771 | REPLICATE_SEND | toPort=5299 | version=35 | entries=5
-1761308348771 | REPLICATE_SEND | toPort=5199 | version=35 | entries=5
-1761308348774 | REPLICATE_SEND | toPort=5299 | version=35 | entries=5
-1761308349882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308350185 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308350258 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308350258}
-1761308350259 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308350258}
-1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308350259}
-1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308350260}
-1761308350260 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308350260}
-1761308350261 | REPLICATE_APPLY | version=38 | entries=5
-1761308350263 | REPLICATE_SEND | toPort=5199 | version=38 | entries=5
-1761308350263 | REPLICATE_SEND | toPort=5199 | version=37 | entries=5
-1761308350263 | REPLICATE_SEND | toPort=5199 | version=38 | entries=5
-1761308350263 | REPLICATE_APPLY | version=40 | entries=5
-1761308350266 | REPLICATE_SEND | toPort=5199 | version=40 | entries=5
-1761308350267 | REPLICATE_APPLY | version=38 | entries=5
-1761308350268 | REPLICATE_SEND | toPort=5299 | version=37 | entries=5
-1761308350268 | REPLICATE_SEND | toPort=5299 | version=38 | entries=5
-1761308350268 | REPLICATE_SEND | toPort=5299 | version=38 | entries=5
-1761308350269 | REPLICATE_APPLY | version=40 | entries=5
-1761308350271 | REPLICATE_SEND | toPort=5299 | version=40 | entries=5
-1761308350274 | REPLICATE_SEND | toPort=5199 | version=40 | entries=5
-1761308350276 | REPLICATE_SEND | toPort=5299 | version=40 | entries=5
-1761308350687 | LEADER_HEARTBEAT | leaderPort=5299
-1761308350689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308351763 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308351763}
-1761308351763 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308351763}
-1761308351764 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308351764}
-1761308351765 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308351765}
-1761308351766 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308351765}
-1761308351767 | REPLICATE_APPLY | version=43 | entries=5
-1761308351769 | REPLICATE_SEND | toPort=5199 | version=43 | entries=5
-1761308351769 | REPLICATE_APPLY | version=45 | entries=5
-1761308351770 | REPLICATE_SEND | toPort=5199 | version=45 | entries=5
-1761308351770 | REPLICATE_SEND | toPort=5199 | version=44 | entries=5
-1761308351770 | REPLICATE_SEND | toPort=5199 | version=43 | entries=5
-1761308351773 | REPLICATE_APPLY | version=43 | entries=5
-1761308351774 | REPLICATE_APPLY | version=44 | entries=5
-1761308351774 | REPLICATE_SEND | toPort=5299 | version=43 | entries=5
-1761308351775 | REPLICATE_SEND | toPort=5299 | version=44 | entries=5
-1761308351775 | REPLICATE_APPLY | version=45 | entries=5
-1761308351777 | REPLICATE_SEND | toPort=5199 | version=45 | entries=5
-1761308351777 | REPLICATE_SEND | toPort=5299 | version=43 | entries=5
-1761308351777 | REPLICATE_SEND | toPort=5299 | version=45 | entries=5
-1761308351783 | REPLICATE_SEND | toPort=5299 | version=45 | entries=5
-1761308352686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308353268 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308353267}
-1761308353268 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308353267}
-1761308353269 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308353268}
-1761308353270 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308353270}
-1761308353271 | REPLICATE_APPLY | version=48 | entries=5
-1761308353271 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308353270}
-1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
-1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
-1761308353273 | REPLICATE_SEND | toPort=5199 | version=48 | entries=5
-1761308353273 | REPLICATE_APPLY | version=50 | entries=5
-1761308353274 | REPLICATE_SEND | toPort=5199 | version=50 | entries=5
-1761308353275 | REPLICATE_APPLY | version=48 | entries=5
-1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
-1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
-1761308353276 | REPLICATE_SEND | toPort=5299 | version=48 | entries=5
-1761308353277 | REPLICATE_APPLY | version=50 | entries=5
-1761308353279 | REPLICATE_SEND | toPort=5299 | version=50 | entries=5
-1761308353280 | REPLICATE_SEND | toPort=5199 | version=50 | entries=5
-1761308353283 | REPLICATE_SEND | toPort=5299 | version=50 | entries=5
-1761308354687 | LEADER_HEARTBEAT | leaderPort=5299
-1761308354771 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308354771}
-1761308354771 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308354771}
-1761308354772 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308354771}
-1761308354774 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308354774}
-1761308354774 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308354774}
-1761308354776 | REPLICATE_APPLY | version=53 | entries=5
-1761308354778 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
-1761308354778 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
-1761308354779 | REPLICATE_SEND | toPort=5199 | version=53 | entries=5
-1761308354780 | REPLICATE_APPLY | version=55 | entries=5
-1761308354781 | REPLICATE_SEND | toPort=5199 | version=55 | entries=5
-1761308354782 | REPLICATE_APPLY | version=53 | entries=5
-1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
-1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
-1761308354784 | REPLICATE_APPLY | version=55 | entries=5
-1761308354783 | REPLICATE_SEND | toPort=5299 | version=53 | entries=5
-1761308354786 | REPLICATE_SEND | toPort=5299 | version=55 | entries=5
-1761308354787 | REPLICATE_SEND | toPort=5199 | version=55 | entries=5
-1761308354791 | REPLICATE_SEND | toPort=5299 | version=55 | entries=5
-1761308354882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308355187 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308355687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308356274}
-1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308356275}
-1761308356275 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308356275}
-1761308356275 | REPLICATE_APPLY | version=56 | entries=5
-1761308356275 | REPLICATE_SEND | toPort=5199 | version=56 | entries=5
-1761308356277 | REPLICATE_APPLY | version=58 | entries=5
-1761308356277 | REPLICATE_APPLY | version=56 | entries=5
-1761308356278 | REPLICATE_SEND | toPort=5199 | version=58 | entries=5
-1761308356278 | REPLICATE_SEND | toPort=5299 | version=56 | entries=5
-1761308356278 | REPLICATE_SEND | toPort=5199 | version=58 | entries=5
-1761308356279 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308356279}
-1761308356280 | REPLICATE_APPLY | version=58 | entries=5
-1761308356280 | REPLICATE_SEND | toPort=5299 | version=58 | entries=5
-1761308356280 | REPLICATE_SEND | toPort=5299 | version=58 | entries=5
-1761308356280 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308356280}
-1761308356281 | REPLICATE_APPLY | version=59 | entries=5
-1761308356281 | REPLICATE_SEND | toPort=5199 | version=59 | entries=5
-1761308356282 | REPLICATE_APPLY | version=60 | entries=5
-1761308356283 | REPLICATE_SEND | toPort=5199 | version=60 | entries=5
-1761308356283 | REPLICATE_APPLY | version=59 | entries=5
-1761308356283 | REPLICATE_SEND | toPort=5299 | version=59 | entries=5
-1761308356283 | REPLICATE_APPLY | version=60 | entries=5
-1761308356284 | REPLICATE_SEND | toPort=5299 | version=60 | entries=5
-1761308356688 | LEADER_HEARTBEAT | leaderPort=5299
-1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308357777}
-1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308357777}
-1761308357777 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308357777}
-1761308357783 | REPLICATE_APPLY | version=63 | entries=5
-1761308357784 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
-1761308357784 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
-1761308357785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308357785}
-1761308357785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308357785}
-1761308357786 | REPLICATE_SEND | toPort=5199 | version=63 | entries=5
-1761308357785 | REPLICATE_APPLY | version=63 | entries=5
-1761308357787 | REPLICATE_APPLY | version=64 | entries=5
-1761308357787 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
-1761308357787 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
-1761308357789 | REPLICATE_SEND | toPort=5199 | version=64 | entries=5
-1761308357790 | REPLICATE_SEND | toPort=5299 | version=63 | entries=5
-1761308357791 | REPLICATE_APPLY | version=65 | entries=5
-1761308357791 | REPLICATE_SEND | toPort=5199 | version=65 | entries=5
-1761308357791 | REPLICATE_APPLY | version=64 | entries=5
-1761308357792 | REPLICATE_SEND | toPort=5299 | version=64 | entries=5
-1761308357793 | REPLICATE_APPLY | version=65 | entries=5
-1761308357793 | REPLICATE_SEND | toPort=5299 | version=65 | entries=5
-1761308358686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308359281 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308359281}
-1761308359283 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308359283}
-1761308359284 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308359283}
-1761308359285 | REPLICATE_APPLY | version=67 | entries=5
-1761308359285 | REPLICATE_SEND | toPort=5199 | version=67 | entries=5
-1761308359285 | REPLICATE_SEND | toPort=5199 | version=67 | entries=5
-1761308359285 | REPLICATE_APPLY | version=68 | entries=5
-1761308359286 | REPLICATE_SEND | toPort=5199 | version=68 | entries=5
-1761308359286 | REPLICATE_APPLY | version=67 | entries=5
-1761308359287 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308359286}
-1761308359287 | REPLICATE_SEND | toPort=5299 | version=67 | entries=5
-1761308359287 | REPLICATE_SEND | toPort=5299 | version=67 | entries=5
-1761308359287 | REPLICATE_APPLY | version=68 | entries=5
-1761308359289 | REPLICATE_SEND | toPort=5299 | version=68 | entries=5
-1761308359289 | REPLICATE_APPLY | version=69 | entries=5
-1761308359290 | REPLICATE_SEND | toPort=5199 | version=69 | entries=5
-1761308359291 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308359290}
-1761308359292 | REPLICATE_APPLY | version=69 | entries=5
-1761308359292 | REPLICATE_SEND | toPort=5299 | version=69 | entries=5
-1761308359293 | REPLICATE_APPLY | version=70 | entries=5
-1761308359293 | REPLICATE_SEND | toPort=5199 | version=70 | entries=5
-1761308359295 | REPLICATE_APPLY | version=70 | entries=5
-1761308359295 | REPLICATE_SEND | toPort=5299 | version=70 | entries=5
-1761308359880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308360186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308360686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308360688 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308360784 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308360783}
-1761308360785 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308360785}
-1761308360786 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308360785}
-1761308360786 | REPLICATE_APPLY | version=71 | entries=5
-1761308360787 | REPLICATE_SEND | toPort=5199 | version=71 | entries=5
-1761308360787 | REPLICATE_APPLY | version=73 | entries=5
-1761308360788 | REPLICATE_SEND | toPort=5199 | version=73 | entries=5
-1761308360788 | REPLICATE_SEND | toPort=5199 | version=73 | entries=5
-1761308360788 | REPLICATE_APPLY | version=71 | entries=5
-1761308360789 | REPLICATE_SEND | toPort=5299 | version=71 | entries=5
-1761308360790 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308360789}
-1761308360790 | REPLICATE_APPLY | version=73 | entries=5
-1761308360791 | REPLICATE_SEND | toPort=5299 | version=73 | entries=5
-1761308360791 | REPLICATE_SEND | toPort=5299 | version=73 | entries=5
-1761308360791 | REPLICATE_APPLY | version=74 | entries=5
-1761308360791 | REPLICATE_SEND | toPort=5199 | version=74 | entries=5
-1761308360793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308360793}
-1761308360793 | REPLICATE_APPLY | version=74 | entries=5
-1761308360796 | REPLICATE_SEND | toPort=5299 | version=74 | entries=5
-1761308360797 | REPLICATE_APPLY | version=75 | entries=5
-1761308360797 | REPLICATE_SEND | toPort=5199 | version=75 | entries=5
-1761308360798 | REPLICATE_APPLY | version=75 | entries=5
-1761308360799 | REPLICATE_SEND | toPort=5299 | version=75 | entries=5
-1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308362288}
-1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308362288}
-1761308362289 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308362288}
-1761308362291 | REPLICATE_APPLY | version=78 | entries=5
-1761308362293 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
-1761308362293 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308362293}
-1761308362294 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
-1761308362295 | REPLICATE_APPLY | version=78 | entries=5
-1761308362296 | REPLICATE_SEND | toPort=5199 | version=78 | entries=5
-1761308362296 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
-1761308362296 | REPLICATE_APPLY | version=79 | entries=5
-1761308362296 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
-1761308362299 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308362297}
-1761308362299 | REPLICATE_SEND | toPort=5199 | version=79 | entries=5
-1761308362299 | REPLICATE_SEND | toPort=5299 | version=78 | entries=5
-1761308362301 | REPLICATE_APPLY | version=80 | entries=5
-1761308362301 | REPLICATE_SEND | toPort=5199 | version=80 | entries=5
-1761308362301 | REPLICATE_APPLY | version=79 | entries=5
-1761308362302 | REPLICATE_SEND | toPort=5299 | version=79 | entries=5
-1761308362303 | REPLICATE_APPLY | version=80 | entries=5
-1761308362304 | REPLICATE_SEND | toPort=5299 | version=80 | entries=5
-1761308362684 | LEADER_HEARTBEAT | leaderPort=5299
-1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308363792}
-1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308363793}
-1761308363793 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308363793}
-1761308363795 | REPLICATE_APPLY | version=83 | entries=5
-1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
-1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
-1761308363796 | REPLICATE_SEND | toPort=5199 | version=83 | entries=5
-1761308363797 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308363796}
-1761308363799 | REPLICATE_APPLY | version=83 | entries=5
-1761308363800 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
-1761308363800 | REPLICATE_APPLY | version=84 | entries=5
-1761308363800 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
-1761308363801 | REPLICATE_SEND | toPort=5199 | version=84 | entries=5
-1761308363801 | REPLICATE_SEND | toPort=5299 | version=83 | entries=5
-1761308363801 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308363801}
-1761308363805 | REPLICATE_APPLY | version=84 | entries=5
-1761308363805 | REPLICATE_APPLY | version=85 | entries=5
-1761308363806 | REPLICATE_SEND | toPort=5299 | version=84 | entries=5
-1761308363806 | REPLICATE_SEND | toPort=5199 | version=85 | entries=5
-1761308363807 | REPLICATE_APPLY | version=85 | entries=5
-1761308363807 | REPLICATE_SEND | toPort=5299 | version=85 | entries=5
-1761308364687 | LEADER_HEARTBEAT | leaderPort=5299
-1761308364881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308365186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308365296 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308365296}
-1761308365296 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308365296}
-1761308365297 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308365297}
-1761308365299 | REPLICATE_APPLY | version=87 | entries=5
-1761308365300 | REPLICATE_SEND | toPort=5199 | version=87 | entries=5
-1761308365300 | REPLICATE_APPLY | version=88 | entries=5
-1761308365301 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308365300}
-1761308365301 | REPLICATE_APPLY | version=87 | entries=5
-1761308365301 | REPLICATE_SEND | toPort=5199 | version=88 | entries=5
-1761308365301 | REPLICATE_SEND | toPort=5199 | version=88 | entries=5
-1761308365303 | REPLICATE_SEND | toPort=5299 | version=87 | entries=5
-1761308365304 | REPLICATE_APPLY | version=89 | entries=5
-1761308365304 | REPLICATE_SEND | toPort=5199 | version=89 | entries=5
-1761308365304 | REPLICATE_APPLY | version=88 | entries=5
-1761308365305 | REPLICATE_SEND | toPort=5299 | version=88 | entries=5
-1761308365305 | REPLICATE_APPLY | version=89 | entries=5
-1761308365305 | REPLICATE_SEND | toPort=5299 | version=88 | entries=5
-1761308365306 | REPLICATE_SEND | toPort=5299 | version=89 | entries=5
-1761308365307 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308365307}
-1761308365308 | REPLICATE_APPLY | version=90 | entries=5
-1761308365309 | REPLICATE_SEND | toPort=5199 | version=90 | entries=5
-1761308365310 | REPLICATE_APPLY | version=90 | entries=5
-1761308365310 | REPLICATE_SEND | toPort=5299 | version=90 | entries=5
-1761308365687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308366685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308366799 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308366799}
-1761308366800 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308366799}
-1761308366799 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308366799}
-1761308366804 | REPLICATE_APPLY | version=93 | entries=5
-1761308366804 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308366804}
-1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
-1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
-1761308366804 | REPLICATE_SEND | toPort=5199 | version=93 | entries=5
-1761308366806 | REPLICATE_APPLY | version=93 | entries=5
-1761308366807 | REPLICATE_APPLY | version=94 | entries=5
-1761308366807 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
-1761308366807 | REPLICATE_SEND | toPort=5199 | version=94 | entries=5
-1761308366809 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
-1761308366809 | REPLICATE_SEND | toPort=5299 | version=93 | entries=5
-1761308366810 | REPLICATE_APPLY | version=94 | entries=5
-1761308366810 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308366810}
-1761308366810 | REPLICATE_SEND | toPort=5299 | version=94 | entries=5
-1761308366811 | REPLICATE_APPLY | version=95 | entries=5
-1761308366811 | REPLICATE_SEND | toPort=5199 | version=95 | entries=5
-1761308366812 | REPLICATE_APPLY | version=95 | entries=5
-1761308366812 | REPLICATE_SEND | toPort=5299 | version=95 | entries=5
-1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308368304}
-1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308368304}
-1761308368304 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308368304}
-1761308368307 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308368306}
-1761308368307 | REPLICATE_APPLY | version=98 | entries=5
-1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
-1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
-1761308368308 | REPLICATE_SEND | toPort=5199 | version=98 | entries=5
-1761308368309 | REPLICATE_APPLY | version=99 | entries=5
-1761308368310 | REPLICATE_SEND | toPort=5199 | version=99 | entries=5
-1761308368312 | REPLICATE_APPLY | version=98 | entries=5
-1761308368312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308368312}
-1761308368313 | REPLICATE_APPLY | version=99 | entries=5
-1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
-1761308368313 | REPLICATE_SEND | toPort=5299 | version=99 | entries=5
-1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
-1761308368313 | REPLICATE_SEND | toPort=5299 | version=98 | entries=5
-1761308368315 | REPLICATE_APPLY | version=100 | entries=5
-1761308368315 | REPLICATE_SEND | toPort=5199 | version=100 | entries=5
-1761308368316 | REPLICATE_APPLY | version=100 | entries=5
-1761308368316 | REPLICATE_SEND | toPort=5299 | version=100 | entries=5
-1761308368686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308369807}
-1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308369807}
-1761308369809 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308369808}
-1761308369807 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308369807}
-1761308369810 | REPLICATE_APPLY | version=104 | entries=5
-1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
-1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
-1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
-1761308369811 | REPLICATE_SEND | toPort=5199 | version=104 | entries=5
-1761308369813 | REPLICATE_APPLY | version=104 | entries=5
-1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
-1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
-1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
-1761308369813 | REPLICATE_SEND | toPort=5299 | version=104 | entries=5
-1761308369814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308369813}
-1761308369816 | REPLICATE_APPLY | version=105 | entries=5
-1761308369816 | REPLICATE_SEND | toPort=5199 | version=105 | entries=5
-1761308369817 | REPLICATE_APPLY | version=105 | entries=5
-1761308369818 | REPLICATE_SEND | toPort=5299 | version=105 | entries=5
-1761308369881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308370185 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308370684 | LEADER_HEARTBEAT | leaderPort=5299
-1761308370686 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308371311}
-1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308371311}
-1761308371312 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308371311}
-1761308371313 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308371313}
-1761308371314 | REPLICATE_APPLY | version=108 | entries=5
-1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
-1761308371316 | REPLICATE_APPLY | version=109 | entries=5
-1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
-1761308371314 | REPLICATE_SEND | toPort=5199 | version=108 | entries=5
-1761308371316 | REPLICATE_SEND | toPort=5199 | version=109 | entries=5
-1761308371316 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308371316}
-1761308371317 | REPLICATE_APPLY | version=108 | entries=5
-1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
-1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
-1761308371317 | REPLICATE_SEND | toPort=5299 | version=108 | entries=5
-1761308371318 | REPLICATE_APPLY | version=109 | entries=5
-1761308371319 | REPLICATE_SEND | toPort=5299 | version=109 | entries=5
-1761308371319 | REPLICATE_APPLY | version=110 | entries=5
-1761308371319 | REPLICATE_SEND | toPort=5199 | version=110 | entries=5
-1761308371321 | REPLICATE_APPLY | version=110 | entries=5
-1761308371321 | REPLICATE_SEND | toPort=5299 | version=110 | entries=5
-1761308372683 | LEADER_HEARTBEAT | leaderPort=5299
-1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308372814}
-1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308372814}
-1761308372814 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308372814}
-1761308372816 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308372816}
-1761308372816 | REPLICATE_APPLY | version=113 | entries=5
-1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
-1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
-1761308372817 | REPLICATE_SEND | toPort=5199 | version=113 | entries=5
-1761308372817 | REPLICATE_APPLY | version=114 | entries=5
-1761308372817 | REPLICATE_SEND | toPort=5199 | version=114 | entries=5
-1761308372817 | REPLICATE_APPLY | version=113 | entries=5
-1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
-1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
-1761308372818 | REPLICATE_APPLY | version=114 | entries=5
-1761308372818 | REPLICATE_SEND | toPort=5299 | version=113 | entries=5
-1761308372818 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308372818}
-1761308372819 | REPLICATE_SEND | toPort=5299 | version=114 | entries=5
-1761308372819 | REPLICATE_APPLY | version=115 | entries=5
-1761308372819 | REPLICATE_SEND | toPort=5199 | version=115 | entries=5
-1761308372820 | REPLICATE_APPLY | version=115 | entries=5
-1761308372820 | REPLICATE_SEND | toPort=5299 | version=115 | entries=5
-1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308374317}
-1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308374317}
-1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308374317}
-1761308374317 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308374317}
-1761308374319 | REPLICATE_APPLY | version=119 | entries=5
-1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
-1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
-1761308374319 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
-1761308374320 | REPLICATE_APPLY | version=119 | entries=5
-1761308374320 | REPLICATE_SEND | toPort=5199 | version=119 | entries=5
-1761308374320 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308374320}
-1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
-1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
-1761308374320 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
-1761308374321 | REPLICATE_SEND | toPort=5299 | version=119 | entries=5
-1761308374322 | REPLICATE_APPLY | version=120 | entries=5
-1761308374322 | REPLICATE_SEND | toPort=5199 | version=120 | entries=5
-1761308374323 | REPLICATE_APPLY | version=120 | entries=5
-1761308374323 | REPLICATE_SEND | toPort=5299 | version=120 | entries=5
-1761308374683 | LEADER_HEARTBEAT | leaderPort=5299
-1761308374880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308375184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308375687 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308375819}
-1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308375819}
-1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308375819}
-1761308375820 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308375819}
-1761308375823 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308375823}
-1761308375823 | REPLICATE_APPLY | version=124 | entries=5
-1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
-1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
-1761308375824 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
-1761308375825 | REPLICATE_SEND | toPort=5199 | version=124 | entries=5
-1761308375827 | REPLICATE_APPLY | version=124 | entries=5
-1761308375829 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
-1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
-1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
-1761308375830 | REPLICATE_SEND | toPort=5299 | version=124 | entries=5
-1761308375831 | REPLICATE_APPLY | version=125 | entries=5
-1761308375831 | REPLICATE_SEND | toPort=5199 | version=125 | entries=5
-1761308375832 | REPLICATE_APPLY | version=125 | entries=5
-1761308375832 | REPLICATE_SEND | toPort=5299 | version=125 | entries=5
-1761308376685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308377324}
-1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308377324}
-1761308377324 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308377324}
-1761308377326 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308377325}
-1761308377325 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308377324}
-1761308377327 | REPLICATE_APPLY | version=130 | entries=5
-1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
-1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
-1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
-1761308377328 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
-1761308377331 | REPLICATE_APPLY | version=130 | entries=5
-1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
-1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
-1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
-1761308377332 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
-1761308377335 | REPLICATE_SEND | toPort=5199 | version=130 | entries=5
-1761308377337 | REPLICATE_SEND | toPort=5299 | version=130 | entries=5
-1761308378689 | LEADER_HEARTBEAT | leaderPort=5299
-1761308378829 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308378828}
-1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308378830}
-1761308378831 | REPLICATE_APPLY | version=131 | entries=5
-1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308378829}
-1761308378830 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308378830}
-1761308378832 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308378831}
-1761308378832 | REPLICATE_SEND | toPort=5199 | version=131 | entries=5
-1761308378833 | REPLICATE_APPLY | version=135 | entries=5
-1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
-1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
-1761308378833 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
-1761308378833 | REPLICATE_APPLY | version=131 | entries=5
-1761308378836 | REPLICATE_SEND | toPort=5299 | version=131 | entries=5
-1761308378837 | REPLICATE_APPLY | version=135 | entries=5
-1761308378837 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
-1761308378837 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
-1761308378839 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
-1761308378839 | REPLICATE_SEND | toPort=5199 | version=135 | entries=5
-1761308378841 | REPLICATE_SEND | toPort=5299 | version=135 | entries=5
-1761308379881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308380184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308380333 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308380332}
-1761308380334 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308380333}
-1761308380334 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308380333}
-1761308380334 | REPLICATE_APPLY | version=136 | entries=5
-1761308380335 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308380334}
-1761308380335 | REPLICATE_SEND | toPort=5199 | version=136 | entries=5
-1761308380335 | REPLICATE_APPLY | version=138 | entries=5
-1761308380335 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308380335}
-1761308380336 | REPLICATE_APPLY | version=139 | entries=5
-1761308380336 | REPLICATE_APPLY | version=136 | entries=5
-1761308380336 | REPLICATE_SEND | toPort=5199 | version=138 | entries=5
-1761308380337 | REPLICATE_SEND | toPort=5199 | version=139 | entries=5
-1761308380337 | REPLICATE_SEND | toPort=5199 | version=139 | entries=5
-1761308380339 | REPLICATE_SEND | toPort=5299 | version=136 | entries=5
-1761308380340 | REPLICATE_APPLY | version=138 | entries=5
-1761308380340 | REPLICATE_SEND | toPort=5299 | version=138 | entries=5
-1761308380341 | REPLICATE_APPLY | version=140 | entries=5
-1761308380341 | REPLICATE_APPLY | version=139 | entries=5
-1761308380341 | REPLICATE_SEND | toPort=5199 | version=140 | entries=5
-1761308380343 | REPLICATE_SEND | toPort=5299 | version=139 | entries=5
-1761308380343 | REPLICATE_SEND | toPort=5299 | version=139 | entries=5
-1761308380344 | REPLICATE_APPLY | version=140 | entries=5
-1761308380345 | REPLICATE_SEND | toPort=5299 | version=140 | entries=5
-1761308380684 | LEADER_HEARTBEAT | leaderPort=5299
-1761308380685 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308381835}
-1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308381835}
-1761308381835 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308381835}
-1761308381837 | REPLICATE_APPLY | version=143 | entries=5
-1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
-1761308381837 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308381837}
-1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
-1761308381837 | REPLICATE_SEND | toPort=5199 | version=143 | entries=5
-1761308381837 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308381837}
-1761308381840 | REPLICATE_APPLY | version=143 | entries=5
-1761308381840 | REPLICATE_APPLY | version=145 | entries=5
-1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
-1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
-1761308381840 | REPLICATE_SEND | toPort=5299 | version=143 | entries=5
-1761308381841 | REPLICATE_SEND | toPort=5199 | version=145 | entries=5
-1761308381841 | REPLICATE_SEND | toPort=5199 | version=145 | entries=5
-1761308381841 | REPLICATE_APPLY | version=145 | entries=5
-1761308381842 | REPLICATE_SEND | toPort=5299 | version=145 | entries=5
-1761308381842 | REPLICATE_SEND | toPort=5299 | version=145 | entries=5
-1761308382685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308383338}
-1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308383338}
-1761308383338 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308383338}
-1761308383340 | REPLICATE_APPLY | version=148 | entries=5
-1761308383340 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
-1761308383342 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
-1761308383343 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308383342}
-1761308383343 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308383342}
-1761308383343 | REPLICATE_APPLY | version=148 | entries=5
-1761308383344 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
-1761308383344 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
-1761308383344 | REPLICATE_SEND | toPort=5199 | version=148 | entries=5
-1761308383345 | REPLICATE_APPLY | version=150 | entries=5
-1761308383346 | REPLICATE_SEND | toPort=5199 | version=150 | entries=5
-1761308383346 | REPLICATE_SEND | toPort=5199 | version=150 | entries=5
-1761308383346 | REPLICATE_SEND | toPort=5299 | version=148 | entries=5
-1761308383346 | REPLICATE_APPLY | version=150 | entries=5
-1761308383347 | REPLICATE_SEND | toPort=5299 | version=150 | entries=5
-1761308383347 | REPLICATE_SEND | toPort=5299 | version=150 | entries=5
-1761308384685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308384841 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308384841}
-1761308384842 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308384841}
-1761308384842 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308384841}
-1761308384843 | REPLICATE_APPLY | version=152 | entries=5
-1761308384844 | REPLICATE_SEND | toPort=5199 | version=152 | entries=5
-1761308384844 | REPLICATE_APPLY | version=153 | entries=5
-1761308384845 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308384845}
-1761308384846 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308384845}
-1761308384846 | REPLICATE_SEND | toPort=5199 | version=153 | entries=5
-1761308384846 | REPLICATE_SEND | toPort=5199 | version=153 | entries=5
-1761308384846 | REPLICATE_APPLY | version=152 | entries=5
-1761308384847 | REPLICATE_SEND | toPort=5299 | version=152 | entries=5
-1761308384848 | REPLICATE_APPLY | version=153 | entries=5
-1761308384848 | REPLICATE_APPLY | version=155 | entries=5
-1761308384848 | REPLICATE_SEND | toPort=5299 | version=153 | entries=5
-1761308384850 | REPLICATE_SEND | toPort=5299 | version=153 | entries=5
-1761308384850 | REPLICATE_SEND | toPort=5199 | version=155 | entries=5
-1761308384850 | REPLICATE_SEND | toPort=5199 | version=155 | entries=5
-1761308384851 | REPLICATE_APPLY | version=155 | entries=5
-1761308384851 | REPLICATE_SEND | toPort=5299 | version=155 | entries=5
-1761308384851 | REPLICATE_SEND | toPort=5299 | version=155 | entries=5
-1761308384880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308385186 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308385688 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
-1761308386346 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308386346}
-1761308386346 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308386346}
-1761308386347 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308386346}
-1761308386349 | REPLICATE_APPLY | version=158 | entries=5
-1761308386349 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308386348}
-1761308386349 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
-1761308386349 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
-1761308386350 | REPLICATE_SEND | toPort=5199 | version=158 | entries=5
-1761308386350 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308386350}
-1761308386351 | REPLICATE_APPLY | version=159 | entries=5
-1761308386351 | REPLICATE_APPLY | version=158 | entries=5
-1761308386351 | REPLICATE_SEND | toPort=5199 | version=159 | entries=5
-1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
-1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
-1761308386352 | REPLICATE_SEND | toPort=5299 | version=158 | entries=5
-1761308386354 | REPLICATE_APPLY | version=159 | entries=5
-1761308386356 | REPLICATE_SEND | toPort=5299 | version=159 | entries=5
-1761308386357 | REPLICATE_APPLY | version=160 | entries=5
-1761308386358 | REPLICATE_SEND | toPort=5199 | version=160 | entries=5
-1761308386360 | REPLICATE_APPLY | version=160 | entries=5
-1761308386360 | REPLICATE_SEND | toPort=5299 | version=160 | entries=5
-1761308386683 | LEADER_HEARTBEAT | leaderPort=5299
-1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308387849}
-1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308387848}
-1761308387849 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308387849}
-1761308387851 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308387850}
-1761308387851 | REPLICATE_APPLY | version=163 | entries=5
-1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
-1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
-1761308387852 | REPLICATE_SEND | toPort=5199 | version=163 | entries=5
-1761308387853 | REPLICATE_APPLY | version=164 | entries=5
-1761308387854 | REPLICATE_SEND | toPort=5199 | version=164 | entries=5
-1761308387855 | REPLICATE_APPLY | version=163 | entries=5
-1761308387855 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308387855}
-1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
-1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
-1761308387856 | REPLICATE_APPLY | version=164 | entries=5
-1761308387856 | REPLICATE_SEND | toPort=5299 | version=163 | entries=5
-1761308387860 | REPLICATE_SEND | toPort=5299 | version=164 | entries=5
-1761308387861 | REPLICATE_APPLY | version=165 | entries=5
-1761308387861 | REPLICATE_SEND | toPort=5199 | version=165 | entries=5
-1761308387865 | REPLICATE_APPLY | version=165 | entries=5
-1761308387865 | REPLICATE_SEND | toPort=5299 | version=165 | entries=5
-1761308388686 | LEADER_HEARTBEAT | leaderPort=5299
-1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308389353}
-1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308389353}
-1761308389354 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308389354}
-1761308389353 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308389353}
-1761308389356 | REPLICATE_APPLY | version=169 | entries=5
-1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
-1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
-1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
-1761308389357 | REPLICATE_SEND | toPort=5199 | version=169 | entries=5
-1761308389360 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308389360}
-1761308389361 | REPLICATE_APPLY | version=169 | entries=5
-1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
-1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
-1761308389362 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
-1761308389363 | REPLICATE_SEND | toPort=5299 | version=169 | entries=5
-1761308389366 | REPLICATE_APPLY | version=170 | entries=5
-1761308389367 | REPLICATE_SEND | toPort=5199 | version=170 | entries=5
-1761308389368 | REPLICATE_APPLY | version=170 | entries=5
-1761308389369 | REPLICATE_SEND | toPort=5299 | version=170 | entries=5
-1761308389881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
-1761308390184 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
-1761308390685 | LEADER_HEARTBEAT | leaderPort=5299
-1761308390689 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
-1761308390857 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308390857}
-1761308390857 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308390857}
-1761308390860 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308390859}
-1761308390860 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308390860}
-1761308390860 | REPLICATE_APPLY | version=172 | entries=5
-1761308390862 | REPLICATE_SEND | toPort=5199 | version=172 | entries=5
-1761308390862 | REPLICATE_SEND | toPort=5199 | version=172 | entries=5
-1761308390863 | REPLICATE_APPLY | version=174 | entries=5
-1761308390863 | REPLICATE_SEND | toPort=5199 | version=174 | entries=5
-1761308390863 | REPLICATE_SEND | toPort=5199 | version=174 | entries=5
-1761308390863 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308390863}
-1761308390864 | REPLICATE_APPLY | version=172 | entries=5
-1761308390865 | REPLICATE_SEND | toPort=5299 | version=172 | entries=5
-1761308390865 | REPLICATE_SEND | toPort=5299 | version=172 | entries=5
-1761308390865 | REPLICATE_APPLY | version=174 | entries=5
-1761308390867 | REPLICATE_SEND | toPort=5299 | version=174 | entries=5
-1761308390867 | REPLICATE_SEND | toPort=5299 | version=174 | entries=5
-1761308390868 | REPLICATE_APPLY | version=175 | entries=5
-1761308390869 | REPLICATE_SEND | toPort=5199 | version=175 | entries=5
-1761308390871 | REPLICATE_APPLY | version=175 | entries=5
-1761308390871 | REPLICATE_SEND | toPort=5299 | version=175 | entries=5
-1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-5', latitude=40.04, longitude=-74.04, available=true, timestamp=1761308392361}
-1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-4', latitude=40.03, longitude=-74.03, available=true, timestamp=1761308392361}
-1761308392361 | HEARTBEAT | Heartbeat{ambulanceId='AMB-2', latitude=40.01, longitude=-74.01, available=true, timestamp=1761308392361}
-1761308392364 | HEARTBEAT | Heartbeat{ambulanceId='AMB-1', latitude=40.0, longitude=-74.0, available=true, timestamp=1761308392363}
-1761308392364 | REPLICATE_APPLY | version=178 | entries=5
-1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
-1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
-1761308392365 | REPLICATE_SEND | toPort=5199 | version=178 | entries=5
-1761308392366 | REPLICATE_APPLY | version=178 | entries=5
-1761308392367 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
-1761308392367 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
-1761308392367 | REPLICATE_APPLY | version=179 | entries=5
-1761308392367 | HEARTBEAT | Heartbeat{ambulanceId='AMB-3', latitude=40.02, longitude=-74.02, available=true, timestamp=1761308392367}
-1761308392369 | REPLICATE_SEND | toPort=5299 | version=178 | entries=5
-1761308392369 | REPLICATE_SEND | toPort=5199 | version=179 | entries=5
-1761308392370 | REPLICATE_APPLY | version=180 | entries=5
-1761308392371 | REPLICATE_SEND | toPort=5199 | version=180 | entries=5
-1761308392371 | REPLICATE_APPLY | version=179 | entries=5
-1761308392371 | REPLICATE_SEND | toPort=5299 | version=179 | entries=5
-1761308392372 | REPLICATE_APPLY | version=180 | entries=5
-1761308392372 | REPLICATE_SEND | toPort=5299 | version=180 | entries=5
-1761308392684 | LEADER_HEARTBEAT | leaderPort=5299
+1761638260813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638261026 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638262041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638262815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638264819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638264821 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638266029 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638266812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638267044 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638268819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638269830 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638270820 | LEADER_HEARTBEAT | leaderPort=5299
+1761638271032 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638272060 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638272817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638274815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638274818 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638276040 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=2 | samples=2
+1761638276813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638277060 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638278813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638279820 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638280813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638281021 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638282042 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638282814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638284814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638284818 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638286027 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638286814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638287047 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638288813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638289829 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638290821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638291028 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638292042 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638292822 | LEADER_HEARTBEAT | leaderPort=5299
+1761638294816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638294823 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638296023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638296813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638297060 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761638298817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638299817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638300824 | LEADER_HEARTBEAT | leaderPort=5299
+1761638301155 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=10 | samples=2
+1761638302081 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638302830 | LEADER_HEARTBEAT | leaderPort=5299
+1761638304816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638304824 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761638306039 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761638306820 | LEADER_HEARTBEAT | leaderPort=5299
+1761638307047 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638308813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638309815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638310815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638311037 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638312049 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638312822 | LEADER_HEARTBEAT | leaderPort=5299
+1761638314821 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638314828 | LEADER_HEARTBEAT | leaderPort=5299
+1761638316040 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638316813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638317043 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638318815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638319820 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638320813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638321026 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638322044 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638322810 | LEADER_HEARTBEAT | leaderPort=5299
+1761638324813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638324820 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638326023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638326824 | LEADER_HEARTBEAT | leaderPort=5299
+1761638327045 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638328819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638329822 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638330824 | LEADER_HEARTBEAT | leaderPort=5299
+1761638331030 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638332044 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638332813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638334815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638334817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638336030 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761638336816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638337054 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638338819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638339824 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638340815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638341058 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=2 | samples=2
+1761638342039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638342818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638344813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638344816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638346022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638346812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638347039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638348815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638349837 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638350816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638351033 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761638352041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638352813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638354833 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761638354826 | LEADER_HEARTBEAT | leaderPort=5299
+1761638356032 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638356821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638357055 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638358824 | LEADER_HEARTBEAT | leaderPort=5299
+1761638359815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638360812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638361028 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638362040 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638362812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638364813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638364817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638366040 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638366826 | LEADER_HEARTBEAT | leaderPort=5299
+1761638367045 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638368819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638369814 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638370812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638371032 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761638372039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638372813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638374820 | LEADER_HEARTBEAT | leaderPort=5299
+1761638374833 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638376038 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761638376818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638377046 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638378812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638379829 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638380811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638381039 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638382048 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638382825 | LEADER_HEARTBEAT | leaderPort=5299
+1761638384828 | LEADER_HEARTBEAT | leaderPort=5299
+1761638384830 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638386035 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638386826 | LEADER_HEARTBEAT | leaderPort=5299
+1761638387053 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638388815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638389833 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638390821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638391047 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638392053 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638392821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638394817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638394846 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761638396027 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638396818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638397039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638398818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638399816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638400816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638401022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638402040 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638402813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638404811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638404812 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638406025 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638406814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638407049 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638408817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638409822 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638410825 | LEADER_HEARTBEAT | leaderPort=5299
+1761638411032 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638412041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638412811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638414815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638414818 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638416023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638416812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638417037 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638418812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638419815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638420812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638421023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638422038 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638422812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638424821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638424825 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638426021 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638426825 | LEADER_HEARTBEAT | leaderPort=5299
+1761638427053 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638428813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638429816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638430814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638431022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638432041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638432821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638434815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638434819 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638436025 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638436819 | LEADER_HEARTBEAT | leaderPort=5299
+1761638437041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638438828 | LEADER_HEARTBEAT | leaderPort=5299
+1761638439822 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638440821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638441028 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638442049 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638442816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638444828 | LEADER_HEARTBEAT | leaderPort=5299
+1761638444828 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638446037 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638446811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638447048 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638448812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638449815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638450813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638451024 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638452041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638452812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638454813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638454817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638456022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638456813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638457040 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638458812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638459816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638460812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638461024 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638462039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638462812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638464812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638464815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638466023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638466814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638467040 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638468812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638469816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638470812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638471022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638472039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638472814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638474812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638474815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638476022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638476811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638477037 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638478812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638479816 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638480813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638481023 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638482041 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638482813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638484813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638484817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638486025 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638486811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638487037 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638488813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638489817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638490811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638491024 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638492063 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638492825 | LEADER_HEARTBEAT | leaderPort=5299
+1761638494815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638494820 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638496022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638496815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638497039 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638498813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638499815 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638500814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638501061 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-2 | samples=2
+1761638502045 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638502815 | LEADER_HEARTBEAT | leaderPort=5299
+1761638504903 | LEADER_HEARTBEAT | leaderPort=5299
+1761638505026 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=12 | samples=2
+1761638506025 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638506813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638507046 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638508814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638509819 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638510834 | LEADER_HEARTBEAT | leaderPort=5299
+1761638511036 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638512065 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638512818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638514821 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638514821 | LEADER_HEARTBEAT | leaderPort=5299
+1761638516033 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638516818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638517049 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761638518818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638519821 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638520822 | LEADER_HEARTBEAT | leaderPort=5299
+1761638521032 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638522037 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638522813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638524826 | LEADER_HEARTBEAT | leaderPort=5299
+1761638524828 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638526031 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638526835 | LEADER_HEARTBEAT | leaderPort=5299
+1761638527046 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638528818 | LEADER_HEARTBEAT | leaderPort=5299
+1761638529846 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638530816 | LEADER_HEARTBEAT | leaderPort=5299
+1761638531029 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638532037 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638532813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638534817 | LEADER_HEARTBEAT | leaderPort=5299
+1761638534824 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638536021 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638536812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638537047 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638538814 | LEADER_HEARTBEAT | leaderPort=5299
+1761638539817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638540813 | LEADER_HEARTBEAT | leaderPort=5299
+1761638541024 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638542049 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761638542811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638544811 | LEADER_HEARTBEAT | leaderPort=5299
+1761638544817 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638546022 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638546453 | LEADER_ELECTED | leaderPort=5299
+1761638546505 | SERVER_STARTED | id=1 | port=5199
+1761638546587 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=1
+1761638546812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638547038 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=1
+1761638548812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638549830 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=3 | samples=1
+1761638550812 | LEADER_HEARTBEAT | leaderPort=5299
+1761638551455 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=1
+1761638551847 | LEADER_ELECTED | leaderPort=5299
+1761638551860 | LEADER_HEARTBEAT | leaderPort=5299
+1761638551880 | SERVER_STARTED | id=2 | port=5299
+1761638552051 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=3 | samples=1
+1761638554852 | LEADER_ELECTED | leaderPort=5299
+1761638554853 | LEADER_HEARTBEAT | leaderPort=5299
+1761638555086 | LEADER_ELECTED | leaderPort=5299
+1761638556909 | LEADER_ELECTED | leaderPort=5299
+1761638556910 | LEADER_HEARTBEAT | leaderPort=5299
+1761638942874 | LEADER_ELECTED | leaderPort=5299
+1761638942915 | SERVER_STARTED | id=0 | port=5099
+1761638944870 | LEADER_ELECTED | leaderPort=5299
+1761638946877 | LEADER_ELECTED | leaderPort=5299
+1761638948889 | LEADER_ELECTED | leaderPort=5299
+1761638950870 | LEADER_ELECTED | leaderPort=5299
+1761638952871 | LEADER_ELECTED | leaderPort=5299
+1761638954872 | LEADER_ELECTED | leaderPort=5299
+1761638956870 | LEADER_ELECTED | leaderPort=5299
+1761638958828 | LEADER_ELECTED | leaderPort=5299
+1761638958862 | SERVER_STARTED | id=1 | port=5199
+1761638958868 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=1
+1761638958871 | LEADER_ELECTED | leaderPort=5299
+1761638960826 | LEADER_ELECTED | leaderPort=5299
+1761638960872 | LEADER_ELECTED | leaderPort=5299
+1761638962829 | LEADER_ELECTED | leaderPort=5299
+1761638962878 | LEADER_ELECTED | leaderPort=5299
+1761638962902 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=3 | samples=1
+1761638963838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=1
+1761638964841 | LEADER_ELECTED | leaderPort=5299
+1761638964872 | LEADER_ELECTED | leaderPort=5299
+1761638966827 | LEADER_ELECTED | leaderPort=5299
+1761638966872 | LEADER_ELECTED | leaderPort=5299
+1761638967876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=1
+1761638968827 | LEADER_ELECTED | leaderPort=5299
+1761638968835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=1
+1761638968872 | LEADER_ELECTED | leaderPort=5299
+1761638970827 | LEADER_ELECTED | leaderPort=5299
+1761638970871 | LEADER_ELECTED | leaderPort=5299
+1761638972827 | LEADER_ELECTED | leaderPort=5299
+1761638972875 | LEADER_ELECTED | leaderPort=5299
+1761638972880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=1
+1761638973829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=1
+1761638973907 | LEADER_ELECTED | leaderPort=5299
+1761638973923 | LEADER_HEARTBEAT | leaderPort=5299
+1761638973940 | SERVER_STARTED | id=2 | port=5299
+1761638973952 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638975936 | LEADER_HEARTBEAT | leaderPort=5299
+1761638977888 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638977906 | LEADER_HEARTBEAT | leaderPort=5299
+1761638978840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761638978912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638979911 | LEADER_HEARTBEAT | leaderPort=5299
+1761638981909 | LEADER_HEARTBEAT | leaderPort=5299
+1761638982880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638983834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638983909 | LEADER_HEARTBEAT | leaderPort=5299
+1761638983915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638985909 | LEADER_HEARTBEAT | leaderPort=5299
+1761638987891 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761638987909 | LEADER_HEARTBEAT | leaderPort=5299
+1761638988834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638988914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638989916 | LEADER_HEARTBEAT | leaderPort=5299
+1761638991909 | LEADER_HEARTBEAT | leaderPort=5299
+1761638992879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761638993835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638993915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761638993939 | LEADER_HEARTBEAT | leaderPort=5299
+1761638995908 | LEADER_HEARTBEAT | leaderPort=5299
+1761638997880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761638997907 | LEADER_HEARTBEAT | leaderPort=5299
+1761638998836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761638998916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761638999908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639001906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639002877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639003832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639003907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639003910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639005908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639007873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639007907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639008831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639008909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639009909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639011907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639012877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639013834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639013910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639013912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639015907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639017877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639017907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639018836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639018911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639019907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639021997 | LEADER_HEARTBEAT | leaderPort=5299
+1761639022875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639023833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639023916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639023917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639025908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639027879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639027908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639028834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639028911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639029906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639031909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639032875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639033833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639033908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639033911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639035907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639037879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639037908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639038830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639038910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639039907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639041908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639042876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639043832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639043906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639043910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639045907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639047876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639047908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639048831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639048910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639049907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639051908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639052876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639053833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639053905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639053909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639055907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639057877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639057907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639058840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639058926 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639059920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639061922 | LEADER_HEARTBEAT | leaderPort=5299
+1761639062889 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639063850 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639063912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639063921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639065913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639067893 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639067910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639068855 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639068927 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639069916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639071905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639072873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639073835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639073907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639073911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639075907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639077876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639077907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639078850 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639078910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639079908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639081909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639082875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639083832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639083908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639083909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639085906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639087876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639087907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639088828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639088910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639089907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639091908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639092874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639093828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639093907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639093908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639095913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639097877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639097909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639098835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639098957 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639099905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639101906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639102875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639103842 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639103922 | LEADER_HEARTBEAT | leaderPort=5299
+1761639103923 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639105919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639107892 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639107918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639108841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639108906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639109908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639111907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639112875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639113829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639113911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639113911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639115906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639117875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639117906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639118829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639118907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639119906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639121907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639122875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639123837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639123911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639123916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639125909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639127878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639127923 | LEADER_HEARTBEAT | leaderPort=5299
+1761639128836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639128913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639129908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639131905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639132873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639133828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639133904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639133906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639135905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639137889 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639137918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639138834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639138909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639139914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639141913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639142885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639143829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639143904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639143907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639145906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639147881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639147908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639148835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639148912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639149913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639151906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639152873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639153832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639153908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639153912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639155908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639157876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639157908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639158829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639158909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639159908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639161907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639162885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639163835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639163919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639163921 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639165909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639167882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639167914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639168840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639168913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639169914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639171910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639172878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639173843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639173915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639173917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639175919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639177890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639177917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639178832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639178915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639179906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639181909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639182873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639183832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639183906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639183910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639185907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639186812 | ASSIGNMENT_FAIL | req=REQ-1
+1761639187875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639187907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639188832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639188951 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639189914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639191906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639192888 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639193831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639193913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639193915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639195913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639197887 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639197916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639198845 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639198925 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639199930 | LEADER_HEARTBEAT | leaderPort=5299
+1761639201905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639202885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639203837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639203912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639203915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639205913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639207887 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639207916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639208839 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639208911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639209908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639211907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639212875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639213832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639213906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639213909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639215907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639217876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639217906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639218835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639218910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639219906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639221906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639222874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639223828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639223905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639223908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639225907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639227930 | LEADER_HEARTBEAT | leaderPort=5299
+1761639227942 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639228843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639228916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639229931 | LEADER_HEARTBEAT | leaderPort=5299
+1761639231906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639232887 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639233835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639233909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639233917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761639235908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639237879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639237918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639238841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639238920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639239925 | LEADER_HEARTBEAT | leaderPort=5299
+1761639241909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639242878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639243836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639243913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639243907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639245917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639247873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639247907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639248835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639248928 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639249921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639251918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639252899 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639253835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639253909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639253914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639255923 | LEADER_HEARTBEAT | leaderPort=5299
+1761639257885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639257914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639258833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639258918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639259925 | LEADER_HEARTBEAT | leaderPort=5299
+1761639261911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639262881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639263839 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639263921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639263929 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639265918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639267890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639267919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639268841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639268920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639269913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639271910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639272882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639273844 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639273905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639273908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639275906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639277877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639277905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639278833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639278910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639279907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639281904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639283154 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639283861 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639283936 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639283931 | LEADER_HEARTBEAT | leaderPort=5299
+1761639285929 | LEADER_HEARTBEAT | leaderPort=5299
+1761639287873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639287906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639288861 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639288908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639289910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639291911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639292875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639293919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639293927 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639293933 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639295915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639297884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639297910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639298831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639298916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639299906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639301906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639302901 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639303845 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639303913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639303919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639305912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639307884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639307910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639308838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639308917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639309905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639311908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639312878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639313833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639313916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639313920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639315940 | LEADER_HEARTBEAT | leaderPort=5299
+1761639317879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639317917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639318843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639318923 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639319920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639321909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639322877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639323829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639323909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639323913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639325910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639327874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639327903 | LEADER_HEARTBEAT | leaderPort=5299
+1761639328827 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639328910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639329910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639331906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639332875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639333831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639333908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639333910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639335910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639337893 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639337915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639338844 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639338920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639339911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639341910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639342877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639343830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639343908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639343910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639345913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639348005 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639348007 | LEADER_HEARTBEAT | leaderPort=5299
+1761639348835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639348905 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639349910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639351905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639352881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639353848 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639353992 | LEADER_HEARTBEAT | leaderPort=5299
+1761639353995 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639355908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639357876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639357905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639358830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639358919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639359980 | LEADER_HEARTBEAT | leaderPort=5299
+1761639361905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639362877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639363834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639363905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639363908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639365917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639367883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639367910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639368830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639368910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639369905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639371904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639372875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639373833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639373914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639373945 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639375909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639377880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639377905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639378833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639378917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639379915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639381910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639382874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639383840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639383909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639383912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639385907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639387879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639387915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639388830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639388915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639389914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639391911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639392882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639393840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639393916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639393922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639395907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639397877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639397906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639398888 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639398957 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639399912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639401907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639402880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639403832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639403906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639403906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639405916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639407885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639407908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639408833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639408909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639409911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639411913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639412876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639413840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639413906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639413908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639415905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639417890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639417912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639418831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639418917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639419909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639421907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639422877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639423840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639423919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639423926 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639425905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639427888 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639427917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639428840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639428945 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639429914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639431915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639432882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639433831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639433909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639433914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639435911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639437874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639437904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639438829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639438908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639439920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639441907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639442884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639443846 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639443921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639443925 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639445919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639447879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639447907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639448836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639448914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639449917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639451921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639452887 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639453843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639453924 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639453924 | LEADER_HEARTBEAT | leaderPort=5299
+1761639455925 | LEADER_HEARTBEAT | leaderPort=5299
+1761639457880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639457909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639458828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639458908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639459917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639461915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639462888 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639463845 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639463920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639463920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639465917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639467883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639467911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639468837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639468918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639469920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639471910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639472881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639473851 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639473912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639473912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639475911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639477890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639477918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639478829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639478912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639479910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639481911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639482880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639483917 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639483924 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639483930 | LEADER_HEARTBEAT | leaderPort=5299
+1761639485919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639487879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639487910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639488849 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639488949 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639489908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639491924 | LEADER_HEARTBEAT | leaderPort=5299
+1761639492878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639493831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639493915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639493922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639495909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639497879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639497924 | LEADER_HEARTBEAT | leaderPort=5299
+1761639498837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639498905 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639499909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639501910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639502877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639503828 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639503906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639503908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639505909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639507875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639507907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639508831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639508910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639509907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639511909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639512879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639513835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639513912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639513912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639515913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639517879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639517907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639518837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639518913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639519906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639521921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639522882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639523836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639523912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639523915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639525915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639527880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639527911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639528833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639528917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761639529910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639531910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639532885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639533831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639533922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639533922 | LEADER_HEARTBEAT | leaderPort=5299
+1761639535915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639537888 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639537914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639538837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639538919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639539915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639541920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639542873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639543850 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639543951 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-8 | samples=2
+1761639543951 | LEADER_HEARTBEAT | leaderPort=5299
+1761639545915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639547875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639547929 | LEADER_HEARTBEAT | leaderPort=5299
+1761639548848 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=2
+1761639548916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639550027 | LEADER_HEARTBEAT | leaderPort=5299
+1761639551906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639552885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639553835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639553906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639553910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639555912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639557875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639557903 | LEADER_HEARTBEAT | leaderPort=5299
+1761639558831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639558911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639559905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639561911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639562881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639563840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639563906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639563909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639565914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639567884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639567908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639568843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639568906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639569911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639571909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639572874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639573858 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639573905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639573910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639575925 | LEADER_HEARTBEAT | leaderPort=5299
+1761639577881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639577910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639578827 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639578909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639579909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639581923 | LEADER_HEARTBEAT | leaderPort=5299
+1761639582879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639583843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639583904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639583907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639585910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639587881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639587909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639588833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-1 | samples=2
+1761639588921 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639589911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639591904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639592882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639593841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639593915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639593918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639595906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639597879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639597908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639598872 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639598909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639599912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639601904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639602886 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639603831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639603917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639603917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639605912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639607881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639607910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639608841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639608916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639609918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639611911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639612879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639613831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639613913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639613915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639615907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639617882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639617915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639618833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639618907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639619917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639621909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639622876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639623832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639623906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639623907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639625905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639627878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639627906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639628831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639628917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639629911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639631909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639632879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639633831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639633909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639633910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639635911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639637880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639637911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639638842 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639638908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639639910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639641909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639642874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639643832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639643914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639643916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639645918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639647875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639647907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639648832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639648918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639649911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639651907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639652878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639653837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639653907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639653907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639655908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639657882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639657909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639658834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639658914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639659912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639661913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639662873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639663841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639663908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639663911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639665918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639667885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639667914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639668841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639668915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639669911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639671915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639672878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639673832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639673913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639673914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639675913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639677876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639677906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639678840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639678914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639679907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639681913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639682877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639683833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639683915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639683918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639685955 | LEADER_HEARTBEAT | leaderPort=5299
+1761639687881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639687914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639688843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639688916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639689912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639691910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639692883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639693837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639693915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639693920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639695915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639697882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639697913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639698833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639698922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639699913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639701914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639702874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639703835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639703907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639703908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639705912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639707873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639707915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639708833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639708920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639709917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639711919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639712884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639713840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639713915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639713917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639715960 | LEADER_HEARTBEAT | leaderPort=5299
+1761639717877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639717915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639718835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639718913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639719921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639721913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639722877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639723836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639723913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639723913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639725908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639727879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639727916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639728835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639728912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639729911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639731913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639732878 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639733836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639733913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639733914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639735913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639737883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639737913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639738829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639738917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639739909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639741917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639742883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639743833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639743919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639743922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639745992 | LEADER_HEARTBEAT | leaderPort=5299
+1761639747879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639747909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639748848 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639748910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639749923 | LEADER_HEARTBEAT | leaderPort=5299
+1761639751918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639752873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639753839 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639753916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639753916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639755903 | LEADER_HEARTBEAT | leaderPort=5299
+1761639757871 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639757919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639758837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639758921 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639759919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639761907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639762870 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639763835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639763913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639763913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639765906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639767883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639767915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639768832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639768911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639769905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639771909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639772872 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639773834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639773917 | LEADER_HEARTBEAT | leaderPort=5299
+1761639773920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639775904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639777882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639777905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639778838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639778911 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639779911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639781905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639782882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639783833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639783909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639783910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639785908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639787886 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639787909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639789142 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639789160 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639789910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639791913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639792880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639793833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639793910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639793912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639795911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639797884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639797908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639798838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639798919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=1 | samples=2
+1761639799912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639801914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639802874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639803844 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639803915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639803917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639805903 | LEADER_HEARTBEAT | leaderPort=5299
+1761639807876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639807905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639808832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639808913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639809914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639811910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639812882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639813830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639813913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639813913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639815905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639817880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639817912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639818833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639818916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639819912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639821907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639822883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639823835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639823920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639823923 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639825911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639827890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639827922 | LEADER_HEARTBEAT | leaderPort=5299
+1761639828831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639828922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639829919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639831906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639832883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639833841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639833911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639833913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639835912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639837881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639837913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639838832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639838912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639839912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639841912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639842880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639843838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639843909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639843912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639845909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639847882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639847920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639848831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639848921 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639849910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639851910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639852889 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639853851 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=-5 | samples=2
+1761639853913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639853915 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639855915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639857881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639857914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639858840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639858914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639859904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639861906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639862883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639863832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639863912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639863914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639865911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639867875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639867911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639868843 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639868909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761639869904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639871914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639872881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639873841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639873905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639873910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639875906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639877883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639877915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639878835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639878912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639879905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639881910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639882884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639883836 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639883912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639883916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639885906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639887885 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639887915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639888834 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639888912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639889916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639891910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639892875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639893841 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639893922 | LEADER_HEARTBEAT | leaderPort=5299
+1761639893923 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639895916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639897879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-2 | samples=2
+1761639897910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639898837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639898909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639899918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639901909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639902882 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639903838 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639903913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639903917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639905908 | LEADER_HEARTBEAT | leaderPort=5299
+1761639907881 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639907912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639908832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639908913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639909906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639911909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639913153 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639913840 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639913912 | LEADER_HEARTBEAT | leaderPort=5299
+1761639913914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639915910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639917876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639917913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639918831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639918913 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639919914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639921910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639922889 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639923832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639923913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639923914 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639925907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639927883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639927904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639928832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639928919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639929915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639931910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639932879 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639933835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639933915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639933918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639935913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639937876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639937916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639938832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639938924 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639939921 | LEADER_HEARTBEAT | leaderPort=5299
+1761639941920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639942877 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639943830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=1 | samples=2
+1761639943905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639943910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=-1 | samples=2
+1761639945913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639947880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639947911 | LEADER_HEARTBEAT | leaderPort=5299
+1761639948852 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=2
+1761639948918 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639949916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639951915 | LEADER_HEARTBEAT | leaderPort=5299
+1761639952890 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639953837 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639953909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639953917 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639955907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639957880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639957910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639958831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639958920 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639959907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639961909 | LEADER_HEARTBEAT | leaderPort=5299
+1761639962884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639963835 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639963906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639963906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639965906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639967880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639967903 | LEADER_HEARTBEAT | leaderPort=5299
+1761639968830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639968912 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639969920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639971910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639972884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639973832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639973906 | LEADER_HEARTBEAT | leaderPort=5299
+1761639973906 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639975920 | LEADER_HEARTBEAT | leaderPort=5299
+1761639977891 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=-1 | samples=2
+1761639977916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639978831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639978922 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639979919 | LEADER_HEARTBEAT | leaderPort=5299
+1761639981913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639982880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=1 | samples=2
+1761639983832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639983904 | LEADER_HEARTBEAT | leaderPort=5299
+1761639983907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639985914 | LEADER_HEARTBEAT | leaderPort=5299
+1761639987884 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639987918 | LEADER_HEARTBEAT | leaderPort=5299
+1761639988833 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639988910 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639989910 | LEADER_HEARTBEAT | leaderPort=5299
+1761639991913 | LEADER_HEARTBEAT | leaderPort=5299
+1761639992880 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639993853 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=2 | samples=2
+1761639993916 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639993916 | LEADER_HEARTBEAT | leaderPort=5299
+1761639995905 | LEADER_HEARTBEAT | leaderPort=5299
+1761639997876 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761639997907 | LEADER_HEARTBEAT | leaderPort=5299
+1761639998829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761639998909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761639999907 | LEADER_HEARTBEAT | leaderPort=5299
+1761640001905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640002874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640003830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640003905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640003907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640005908 | LEADER_HEARTBEAT | leaderPort=5299
+1761640007874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640007905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640008830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640008919 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640009906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640011909 | LEADER_HEARTBEAT | leaderPort=5299
+1761640012875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640013832 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640013906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640013907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640015905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640017883 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640017906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640018829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640018907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640019906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640021904 | LEADER_HEARTBEAT | leaderPort=5299
+1761640022875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640023831 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640023905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640023907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640025906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640027874 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640027907 | LEADER_HEARTBEAT | leaderPort=5299
+1761640028829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640028909 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640029906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640031904 | LEADER_HEARTBEAT | leaderPort=5299
+1761640032875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640033830 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640033906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640033907 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640035907 | LEADER_HEARTBEAT | leaderPort=5299
+1761640037875 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640037906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640038827 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640038908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640039905 | LEADER_HEARTBEAT | leaderPort=5299
+1761640041906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640042873 | CLOCK_SYNC | myPort=5099 | avgOffsetMs=0 | samples=2
+1761640043829 | CLOCK_SYNC | myPort=5199 | avgOffsetMs=0 | samples=2
+1761640043906 | LEADER_HEARTBEAT | leaderPort=5299
+1761640043908 | CLOCK_SYNC | myPort=5299 | avgOffsetMs=0 | samples=2
+1761640045905 | LEADER_HEARTBEAT | leaderPort=5299

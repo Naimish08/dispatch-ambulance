@@ -76,6 +76,94 @@ What's left to set up?
   - Multi-machine run: Replace "localhost" with each server's hostname/IP in code or constants, open the above ports on each host, and make sure hosts can reach each other. Keep the same RMI_SERVICE_NAME across nodes.
   - Tuning: Adjust heartbeat intervals and clock sync frequency in utils/Constants.java to simulate different loads and timings.
 
+NGINX HTTP load balancer (via HTTP Gateways)
+- Overview
+  - Java RMI isn’t safe to load-balance directly with TCP L4 because stubs must reach the same JVM. This repo includes a tiny HTTP Gateway per RMI node and an NGINX front that round‑robins HTTP requests.
+- What was added
+  - gateway/HttpGateway.java: exposes HTTP endpoints and proxies to RMI:
+    - GET /health → 200 OK for health checks
+    - POST /dispatch (or GET with query) with fields requesterId, latitude/lat, longitude/lon
+  - Dockerfile.gateway: builds a small image containing the HTTP gateway.
+  - nginx.conf: NGINX upstream with three gateways.
+  - docker-compose.yml: spins up 3 gateways + one nginx.
+
+TL;DR: Run with Docker Compose (Windows)
+1) Make sure the three Dispatch servers are running on the host (outside Docker):
+   - Compile (from project root, PowerShell):
+     mkdir out
+     Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName } > sources.txt
+     javac -d out @sources.txt
+   - Start each server in its own terminal:
+     java -cp out dispatch_server.DispatchServer 0  # listens on 5099
+     java -cp out dispatch_server.DispatchServer 1  # listens on 5199
+     java -cp out dispatch_server.DispatchServer 2   # listens on 5299
+2) Ensure a dispatch.log file exists in the project root (gateways read it for /analytics):
+     type nul > dispatch.log
+3) Build and start gateways + NGINX:
+     docker compose up --build -d
+4) Health check (should return OK):
+     curl http://localhost:8080/health
+5) Send a test dispatch request through NGINX:
+   - curl (JSON):
+     curl -X POST "http://localhost:8080/dispatch" -H "Content-Type: application/json" -d '{"requesterId":"REQ-1","latitude":40.1,"longitude":-74.05}'
+   - PowerShell Invoke-RestMethod:
+     $body = @{ requesterId = "REQ-1"; latitude = 40.1; longitude = -74.05 } | ConvertTo-Json
+     Invoke-RestMethod -Method Post -Uri "http://localhost:8080/dispatch" -ContentType "application/json" -Body $body
+6) View analytics (JSON):
+     curl http://localhost:8080/analytics
+7) Useful commands:
+  - See running containers: docker compose ps
+  - Tail logs: docker compose logs -f nginx-lb
+  - Stop everything: docker compose down -v
+
+Notes
+- Instead of starting servers manually, you can run demo.DemoLauncher to bring up servers and ambulances in-process; however, the Docker gateways/NGINX expect the RMI servers to be reachable at host ports 5099/5199/5299.
+- Make sure Docker Desktop is running on Windows and that port 8080 is free on your host.
+- Prereqs on Windows (Docker Desktop)
+  - Install Docker Desktop for Windows (includes Docker Compose v2). Ensure Docker Desktop is running and WSL integration is optional.
+- How to run the system with NGINX in front (Windows)
+  1) Start the three DispatchServer RMI nodes on the host (outside Docker):
+     - Compile (Windows PowerShell):
+       mkdir out
+       Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName } > sources.txt
+       javac -d out @sources.txt
+     - Start each server in its own terminal (or use DemoLauncher if you prefer):
+       java -cp out dispatch_server.DispatchServer 0  # listens on 5099
+       java -cp out dispatch_server.DispatchServer 1  # listens on 5199
+       java -cp out dispatch_server.DispatchServer 2  # listens on 5299
+  2) Build and start gateways + NGINX with Docker Compose from the project root:
+       docker compose up --build -d
+     - This builds the gateway image from Dockerfile.gateway and starts:
+       - gateway1→RMI 5099, gateway2→RMI 5199, gateway3→RMI 5299
+       - nginx listening on host port 8080
+  3) Test through NGINX:
+       curl -X POST "http://localhost:8080/dispatch" \
+         -H "Content-Type: application/json" \
+         -d '{"requesterId":"REQ-1","latitude":40.1,"longitude":-74.05}'
+     - PowerShell alternative (Invoke-RestMethod):
+       $body = @{ requesterId = "REQ-1"; latitude = 40.1; longitude = -74.05 } | ConvertTo-Json
+       Invoke-RestMethod -Method Post -Uri "http://localhost:8080/dispatch" -ContentType "application/json" -Body $body
+     - You should receive a plain-text assignment message.
+  4) Health check:
+       curl http://localhost:8080/health
+  5) Analytics over HTTP (JSON):
+       curl http://localhost:8080/analytics
+     - Example response:
+       {"totalDispatches":10,"avgEtaMin":"2.30","usage":{"AMB-1":4,"AMB-3":6}}
+     - Note: The gateways read analytics from dispatch.log. Ensure the file exists in the project root before starting Docker Compose (create an empty file if needed):
+       type nul > dispatch.log
+
+- Environment/config knobs
+  - Gateways env vars (set in docker-compose.yml):
+    - HTTP_PORT: default 8081 inside containers
+    - RMI_HOST: by default host.docker.internal (mapped to host-gateway); change if RMI servers run elsewhere
+    - RMI_PORT: 5099/5199/5299 per gateway
+  - NGINX: listens on 8080; edit nginx.conf to change upstreams or timeouts.
+
+- Notes
+  - If you prefer to run Dispatch servers inside Compose, you’ll need to export/bind RMI properly and use service names instead of host.docker.internal. The current setup assumes servers run on the host, matching the existing demo.
+  - ClientApp and dispatch_server.LoadBalancer remain usable, but when using NGINX you can simply send HTTP requests to http://localhost:8080/dispatch instead of running ClientApp.
+
 Explanation & flow (what happens when you run DemoLauncher)
 1) Servers start
    - Class: dispatch_server.DispatchServer (3 instances on ports 5099, 5199, 5299)
@@ -130,96 +218,3 @@ License
 - Educational/demo use. No warranty.
 
 
-AWS deployment and MapReduce setup
-
-This project runs fully locally by default. If you want to try it on AWS or run analytics on larger logs, follow the options below.
-
-AWS: simplest way (single EC2 instance)
-- When to use: You want a cloud VM to demo everything on one machine (no cross-host networking headaches).
-- Steps (Amazon Linux 2 or Ubuntu):
-  1) Create an EC2 instance (t3.small or better) with a security group allowing inbound TCP on 5099, 5199, 5299 and SSH 22 from your IP.
-  2) Install Java 17:
-     - Amazon Linux 2: sudo yum install -y java-17-amazon-corretto-headless
-     - Ubuntu: sudo apt-get update && sudo apt-get install -y openjdk-17-jdk
-     - Verify: java -version
-  3) Copy the project to the instance (choose one):
-     - git clone <your-repo-url>
-     - or scp the folder from your machine (Windows PowerShell):
-       scp -r . ec2-user@YOUR_EC2_PUBLIC_DNS:~/ambulance-dispatch-system
-  4) Compile and run on EC2 (same as local):
-     cd ~/ambulance-dispatch-system
-     mkdir -p out
-     find src -name "*.java" > sources.txt   # On Ubuntu/AL2; on Windows use the PowerShell command from above
-     javac -d out @sources.txt
-     java -cp out demo.DemoLauncher
-  5) Observe console output and the generated dispatch.log. You can then run:
-     java -cp out analytics.MapReduceSimulator
-
-Notes about RMI on AWS
-- In this single-VM setup you don’t need to change any code. All services use localhost within the instance.
-- If you later split components across multiple instances, you must:
-  - Open the registry ports (defaults: 5099, 5199, 5299) between instances in security groups.
-  - Also allow ephemeral TCP ports for Java RMI’s exported remote objects (or change the code to use fixed export ports). The simplest path is to keep all servers on one instance.
-  - Replace hardcoded "localhost" lookups in code with the appropriate hostnames/IPs for peers:
-    - dispatch_server/ReplicationManager.java (Naming.lookup)
-    - dispatch_server/ClockSync.java (Naming.lookup)
-    - dispatch_server/LeaderElection.java (Naming.lookup)
-    - demo/DemoLauncher.java (AmbulanceNode created with "localhost")
-    - client/ClientApp.java and dispatch_server/LoadBalancer.java (host parameter can be a public or private DNS name)
-  - For production-style multi-host RMI, consider exporting on fixed ports and opening just those ports in the SG.
-
-Optional: Basic CloudWatch logging
-- Quickest option: stream stdout/stderr by running the app under the CloudWatch Agent or simply redirect to a file and use the CloudWatch Agent to ship the file.
-- Example (redirect):
-  nohup java -cp out demo.DemoLauncher > app.out 2>&1 &
-  Then configure the CloudWatch Agent to ship app.out and dispatch.log.
-
-MapReduce setup options
-- You have three ways to do analytics, from simplest to most scalable:
-
-A) Built-in simulator (no extra setup)
-- Already included: analytics.MapReduceSimulator reads dispatch.log and computes totals and averages.
-- Run locally or on EC2:
-  java -cp out analytics.MapReduceSimulator
-
-B) Hadoop (local/pseudo-distributed) for learning
-- When to use: You want to try a real Hadoop job on one machine.
-- Quick start (Ubuntu/EC2; simplified):
-  1) Install Hadoop (one of many guides):
-     sudo apt-get update && sudo apt-get install -y openjdk-17-jdk
-     # Download a Hadoop binary release (e.g., 3.x) and extract; set HADOOP_HOME and PATH
-  2) Put the log into HDFS:
-     hdfs dfs -mkdir -p /data
-     hdfs dfs -put dispatch.log /data/
-  3) Run a simple Hadoop Streaming job to count ASSIGNED lines and average ETA using awk:
-     hadoop jar $HADOOP_HOME/share/hadoop/tools/lib/hadoop-streaming-*.jar \
-       -D mapreduce.job.name="dads-assignments" \
-       -input /data/dispatch.log \
-       -output /out/dads-assignments \
-       -mapper 'awk -F"|" \'/ASSIGNED/{eta=0; for(i=1;i<=NF;i++){gsub(/^ +| +$/,"",$i); if($i ~ /^etaMin=/){split($i,a,"="); eta=a[2]}}; print "assigned\t" (eta==0?"0":eta)}\'' \
-       -reducer 'awk \'BEGIN{sum=0;cnt=0} {if(NF==2){sum+=int($2);cnt++}} END{avg=(cnt>0?sum/cnt:0); print "total",cnt; print "avgEta",avg}\''
-  4) Fetch results:
-     hdfs dfs -cat /out/dads-assignments/part-*
-
-C) AWS EMR + S3 for scalable analytics
-- When to use: You need to process large logs without managing Hadoop yourself.
-- Steps:
-  1) Upload the log to S3:
-     aws s3 mb s3://YOUR-BUCKET
-     aws s3 cp dispatch.log s3://YOUR-BUCKET/dads/logs/dispatch.log
-  2) Create an EMR cluster (EMR on EC2) with Hadoop (or use EMR Serverless for Spark if preferred).
-  3) Add an EMR Step using Hadoop Streaming to compute simple metrics (similar to the awk-based example above). For example, set:
-     - Input: s3://YOUR-BUCKET/dads/logs/dispatch.log
-     - Output: s3://YOUR-BUCKET/dads/out/assignments
-     - Mapper (bash):
-       awk -F"|" '/ASSIGNED/{eta=0; for(i=1;i<=NF;i++){gsub(/^ +| +$/,"",$i); if($i ~ /^etaMin=/){split($i,a,"="); eta=a[2]}}; print "assigned\t" (eta==0?"0":eta)}'
-     - Reducer (bash):
-       awk 'BEGIN{sum=0;cnt=0} {if(NF==2){sum+=int($2);cnt++}} END{avg=(cnt>0?sum/cnt:0); print "total",cnt; print "avgEta",avg}'
-  4) After the step completes, read results from:
-     aws s3 cp s3://YOUR-BUCKET/dads/out/assignments/part-00000 -
-
-FAQ for AWS/MapReduce
-- Do I need an AWS Load Balancer? No. The demo already uses a client-side round-robin LoadBalancer over the RMI endpoints.
-- Can I run servers on different EC2 instances? Yes, but you must change code references of "localhost" to the correct hostnames and open the right ports (registry and RMI data ports). For a demo, keep them on one instance.
-- Which regions/instance sizes? Any region; t3.small or t3.medium is plenty for the demo.
-- Where are analytics results? For the built-in simulator: console output. For Hadoop/EMR: the output path (HDFS or S3) you choose.
