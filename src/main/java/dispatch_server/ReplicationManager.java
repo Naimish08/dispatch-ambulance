@@ -15,7 +15,7 @@ public class ReplicationManager {
                 peer.replicateAmbulanceState(state, version);
                 ServerUtils.log("REPLICATE_SEND | toPort=" + port + " | version=" + version + " | entries=" + state.size());
             } catch (Exception e) {
-                ServerUtils.log("REPLICATE_FAIL | toPort=" + port + " | err=" + e.getMessage());
+                ServerUtils.log("REPLICATE_FAIL | toPort=" + port + " | version=" + version + " | entries=" + state.size() + " | err=" + e.getMessage() + " | hint=peer_down_or_unbound | action=will_retry_on_next_state_change");
             }
         }
     }

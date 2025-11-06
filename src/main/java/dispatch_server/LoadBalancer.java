@@ -25,12 +25,13 @@ public class LoadBalancer {
             try {
                 DispatchService svc = (DispatchService) Naming.lookup("rmi://" + host + ":" + port + "/" + Constants.RMI_SERVICE_NAME);
                 String res = svc.requestAmbulance(request);
-                ServerUtils.log("LOAD_BALANCER | port=" + port + " | req=" + request.requesterId + " | res=" + res);
+                ServerUtils.log("LOAD_BALANCER | port=" + port + " | req=" + request.requesterId + " | attempt=" + (i+1) + "/" + ports.length + " | res=" + res);
                 return res;
             } catch (Exception e) {
-                ServerUtils.log("LB_FAIL | port=" + port + " | err=" + e.getMessage());
+                ServerUtils.log("LB_FAIL | port=" + port + " | req=" + request.requesterId + " | attempt=" + (i+1) + "/" + ports.length + " | err=" + e.getMessage() + " | action=retry_next");
             }
         }
+        ServerUtils.log("LB_GIVEUP | req=" + request.requesterId + " | triedPorts=" + Arrays.toString(ports) + " | result=All servers unavailable");
         return "All servers unavailable";
     }
 }

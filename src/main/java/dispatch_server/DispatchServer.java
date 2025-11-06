@@ -86,7 +86,9 @@ public class DispatchServer extends UnicastRemoteObject implements DispatchServi
             this.ambulanceState.clear();
             this.ambulanceState.putAll(state);
             this.stateVersion = version;
-            ServerUtils.log("REPLICATE_APPLY | version=" + version + " | entries=" + state.size());
+            ServerUtils.log("REPLICATE_APPLY | myPort=" + port + " | version=" + version + " | entries=" + state.size());
+        } else {
+            ServerUtils.log("REPLICATE_IGNORE | myPort=" + port + " | incomingVersion=" + version + " | localVersion=" + this.stateVersion + " | reason=stale_or_duplicate");
         }
     }
 
